@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T13:09+09:00",
+ "updatedAt": "2026-11-29T12:11+09:00",
  "sources": [
   {
    "company": "Mercari",
@@ -69,7 +69,7 @@
    "company": "Datadog",
    "ats": "greenhouse",
    "board": "datadog",
-   "total": 390,
+   "total": 392,
    "kept": 0,
    "ok": true
   },
@@ -109,7 +109,7 @@
    "company": "Coinbase",
    "ats": "greenhouse",
    "board": "coinbase",
-   "total": 256,
+   "total": 257,
    "kept": 1,
    "ok": true
   },
@@ -269,7 +269,7 @@
    "company": "Elastic",
    "ats": "greenhouse",
    "board": "elastic",
-   "total": 369,
+   "total": 376,
    "kept": 3,
    "ok": true
   },
@@ -373,7 +373,7 @@
    "company": "Aptiv",
    "ats": "workday",
    "board": "aptiv|wd5|APTIV_CAREERS|Seoul",
-   "total": 1,
+   "total": 2,
    "kept": 0,
    "ok": true
   },
@@ -413,7 +413,7 @@
    "company": "LG",
    "ats": "lg",
    "board": "all",
-   "total": 84,
+   "total": 83,
    "kept": 14,
    "ok": true
   },
