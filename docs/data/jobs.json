@@ -1,6 +1,21 @@
 {
- "updatedAt": "2026-11-29T12:11+09:00",
+ "updatedAt": "2026-11-30T12:39+09:00",
  "jobs": [
+  {
+   "id": "naver:all:30005773",
+   "company": "NAVER Cloud",
+   "title": "LINE WORKS AI Infrastructure Operations Engineer (경력)",
+   "category": "클라우드/인프라",
+   "senior": false,
+   "location": "Korea",
+   "region": "한국",
+   "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005773",
+   "posted": null,
+   "firstSeen": "2026-11-30",
+   "source": "naver",
+   "foreign": false,
+   "deadline": "2026-12-16"
+  },
   {
    "id": "greenhouse:coupang:8420251",
    "company": "쿠팡",
@@ -557,21 +572,6 @@
    "deadline": "2026-12-06"
   },
   {
-   "id": "greenhouse:elastic:8382577",
-   "company": "Elastic",
-   "title": "Principal Solution Architect",
-   "category": "클라우드/인프라",
-   "senior": true,
-   "location": "Seoul, South Korea",
-   "region": "한국",
-   "url": "https://jobs.elastic.co/jobs?gh_jid=8382577&gh_jid=8382577",
-   "posted": "2026-11-20",
-   "firstSeen": "2026-11-21",
-   "source": "greenhouse",
-   "foreign": true,
-   "deadline": null
-  },
-  {
    "id": "greenhouse:elastic:8382575",
    "company": "Elastic",
    "title": "Principal Solution Architect",
@@ -580,6 +580,21 @@
    "location": "Indonesia",
    "region": "아시아 기타",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8382575&gh_jid=8382575",
+   "posted": "2026-11-20",
+   "firstSeen": "2026-11-21",
+   "source": "greenhouse",
+   "foreign": true,
+   "deadline": null
+  },
+  {
+   "id": "greenhouse:elastic:8382577",
+   "company": "Elastic",
+   "title": "Principal Solution Architect",
+   "category": "클라우드/인프라",
+   "senior": true,
+   "location": "Seoul, South Korea",
+   "region": "한국",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8382577&gh_jid=8382577",
    "posted": "2026-11-20",
    "firstSeen": "2026-11-21",
    "source": "greenhouse",
@@ -900,51 +915,6 @@
    "source": "sk",
    "foreign": false,
    "deadline": null
-  },
-  {
-   "id": "hanwha:all:20214",
-   "company": "한화시스템/ICT",
-   "title": "구매포털(SRM) 시스템 운영 담당자 경력사원 채용",
-   "category": "IT운영/플랫폼",
-   "senior": false,
-   "location": "Korea",
-   "region": "한국",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20214",
-   "posted": null,
-   "firstSeen": "2026-11-18",
-   "source": "hanwha",
-   "foreign": false,
-   "deadline": "2026-11-29"
-  },
-  {
-   "id": "hanwha:all:20208",
-   "company": "한화시스템/ICT",
-   "title": "제조서비스 인프라 운영 경력사원 채용",
-   "category": "클라우드/인프라",
-   "senior": false,
-   "location": "Korea",
-   "region": "한국",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20208",
-   "posted": null,
-   "firstSeen": "2026-11-18",
-   "source": "hanwha",
-   "foreign": false,
-   "deadline": "2026-11-29"
-  },
-  {
-   "id": "hanwha:all:20207",
-   "company": "한화시스템/ICT",
-   "title": "Private 클라우드 기획 경력사원 채용",
-   "category": "클라우드/인프라",
-   "senior": false,
-   "location": "Korea",
-   "region": "한국",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20207",
-   "posted": null,
-   "firstSeen": "2026-11-18",
-   "source": "hanwha",
-   "foreign": false,
-   "deadline": "2026-11-29"
   },
   {
    "id": "ashby:airwallex:8858b315-3daf-4d13-b88b-e6a3ce4ec6bb",
@@ -1939,7 +1909,7 @@
   {
    "id": "toss:all:8006356003",
    "company": "토스증권",
-   "title": "데이터 엔지니어 (DataOps) (Data Engineer)",
+   "title": "Data Engineer (DataOps)",
    "category": "AI/데이터",
    "senior": false,
    "location": "Seoul",
@@ -1954,7 +1924,7 @@
   {
    "id": "toss:all:8006361003",
    "company": "토스증권",
-   "title": "데이터 엔지니어 (금융데이터/DRE) (Data Engineer)",
+   "title": "Data Engineer (금융데이터/DRE)",
    "category": "AI/데이터",
    "senior": false,
    "location": "Seoul",
@@ -1969,7 +1939,7 @@
   {
    "id": "toss:all:8000575003",
    "company": "토스",
-   "title": "AI 솔루션 엔지니어 (AI Solution Engineer)",
+   "title": "AI Solution Engineer",
    "category": "AI/데이터",
    "senior": false,
    "location": "Seoul",
@@ -2014,7 +1984,7 @@
   {
    "id": "toss:all:7990802003",
    "company": "토스",
-   "title": "AI 엔지니어 (Ads) (AI Engineer)",
+   "title": "AI Engineer (Ads)",
    "category": "AI/데이터",
    "senior": false,
    "location": "Seoul",
@@ -2029,7 +1999,7 @@
   {
    "id": "toss:all:7987773003",
    "company": "토스",
-   "title": "데이터 엔지니어 (Global) (Data Engineer)",
+   "title": "Data Engineer (Global)",
    "category": "AI/데이터",
    "senior": false,
    "location": "Seoul",
@@ -2164,7 +2134,7 @@
   {
    "id": "toss:all:7834735003",
    "company": "토스증권",
-   "title": "데이터 엔지니어 (금융데이터/자문) (Data Engineer)",
+   "title": "Data Engineer (금융데이터/자문)",
    "category": "AI/데이터",
    "senior": false,
    "location": "Seoul",
@@ -2179,7 +2149,7 @@
   {
    "id": "toss:all:7825510003",
    "company": "토스증권",
-   "title": "AI 엔지니어 (AI Engineer)",
+   "title": "AI Engineer",
    "category": "AI/데이터",
    "senior": false,
    "location": "Seoul",
@@ -2194,7 +2164,7 @@
   {
    "id": "toss:all:7827711003",
    "company": "토스증권",
-   "title": "데이터 엔지니어 (금융데이터/재무) (Data Engineer)",
+   "title": "Data Engineer (금융데이터/재무)",
    "category": "AI/데이터",
    "senior": false,
    "location": "Seoul",
@@ -2269,7 +2239,7 @@
   {
    "id": "toss:all:7820096003",
    "company": "토스증권",
-   "title": "데이터 엔지니어 (AI Service) (Data Engineer)",
+   "title": "Data Engineer (AI Service)",
    "category": "AI/데이터",
    "senior": false,
    "location": "Seoul",
@@ -2374,7 +2344,7 @@
   {
    "id": "toss:all:7758217003",
    "company": "토스",
-   "title": "AI 엔지니어 (Model) (AI Engineer)",
+   "title": "AI Engineer (Model)",
    "category": "AI/데이터",
    "senior": false,
    "location": "Seoul",
@@ -2629,7 +2599,7 @@
   {
    "id": "toss:all:7503655003",
    "company": "토스",
-   "title": "AI 엔지니어 (Brain, AIOC) (AI Engineer)",
+   "title": "AI Engineer (Brain, AIOC)",
    "category": "AI/데이터",
    "senior": false,
    "location": "Seoul",
@@ -2689,7 +2659,7 @@
   {
    "id": "toss:all:7575603003",
    "company": "토스증권",
-   "title": "ML 엔지니어 (LLM) (ML Engineer)",
+   "title": "ML Engineer (LLM)",
    "category": "AI/데이터",
    "senior": false,
    "location": "Seoul",
@@ -2719,7 +2689,7 @@
   {
    "id": "toss:all:7102100003",
    "company": "토스플레이스",
-   "title": "데이터 엔지니어 (Streaming) (Data Engineer)",
+   "title": "Data Engineer (Streaming)",
    "category": "AI/데이터",
    "senior": false,
    "location": "Seoul",
@@ -2779,7 +2749,7 @@
   {
    "id": "toss:all:6545457003",
    "company": "토스",
-   "title": "AI 엔지니어 (Commerce) (AI Engineer)",
+   "title": "AI Engineer (Commerce)",
    "category": "AI/데이터",
    "senior": false,
    "location": "Seoul",
@@ -2809,7 +2779,7 @@
   {
    "id": "toss:all:6304668003",
    "company": "토스인컴",
-   "title": "데이터 엔지니어 (Data Engineer)",
+   "title": "Data Engineer",
    "category": "AI/데이터",
    "senior": false,
    "location": "Seoul",
@@ -2824,7 +2794,7 @@
   {
    "id": "toss:all:6092477003",
    "company": "토스뱅크",
-   "title": "데이터 엔지니어 (Finance) (Data Engineer)",
+   "title": "Data Engineer (Finance)",
    "category": "AI/데이터",
    "senior": false,
    "location": "Seoul",
@@ -2839,7 +2809,7 @@
   {
    "id": "toss:all:5581491003",
    "company": "토스플레이스",
-   "title": "데이터 엔지니어 (Platform) (Data Engineer)",
+   "title": "Data Engineer (Platform)",
    "category": "AI/데이터",
    "senior": false,
    "location": "Seoul",
@@ -2869,7 +2839,7 @@
   {
    "id": "toss:all:5498959003",
    "company": "토스뱅크",
-   "title": "ML 엔지니어 (ML/LLM Ops) (ML Engineer)",
+   "title": "ML Engineer (ML/LLM Ops)",
    "category": "AI/데이터",
    "senior": false,
    "location": "Seoul",
@@ -2884,7 +2854,7 @@
   {
    "id": "toss:all:4695176003",
    "company": "토스뱅크",
-   "title": "데이터 엔지니어 (Platform) (Data Engineer)",
+   "title": "Data Engineer (Platform)",
    "category": "AI/데이터",
    "senior": false,
    "location": "Seoul",
@@ -3030,21 +3000,6 @@
    "source": "sk",
    "foreign": false,
    "deadline": null
-  },
-  {
-   "id": "hanwha:all:20153",
-   "company": "한화시스템/ICT",
-   "title": "그룹 HR 시스템 운영 경력사원 채용",
-   "category": "IT운영/플랫폼",
-   "senior": false,
-   "location": "Korea",
-   "region": "한국",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20153",
-   "posted": null,
-   "firstSeen": "2026-11-13",
-   "source": "hanwha",
-   "foreign": false,
-   "deadline": "2026-11-29"
   },
   {
    "id": "hyundai:all:2026-N2-323",
@@ -3364,7 +3319,7 @@
   {
    "id": "toss:all:6095529003",
    "company": "토스",
-   "title": "서버개발자 (Ads) Server Developer",
+   "title": "Server Developer (Ads)",
    "category": "백엔드",
    "senior": false,
    "location": "Seoul",
@@ -3664,7 +3619,7 @@
   {
    "id": "toss:all:8044385003",
    "company": "토스씨엑스",
-   "title": "콜 인프라 매니저 (Call Infra Manager)",
+   "title": "Call Infra Manager",
    "category": "클라우드/인프라",
    "senior": true,
    "location": "Seoul",
@@ -4234,7 +4189,7 @@
   {
    "id": "toss:all:8007438003",
    "company": "토스",
-   "title": "AI 플랫폼 엔지니어 (Recommendation) (AI Platform Engineer)",
+   "title": "AI Platform Engineer (Recommendation)",
    "category": "IT운영/플랫폼",
    "senior": false,
    "location": "Seoul",
@@ -4249,7 +4204,7 @@
   {
    "id": "toss:all:8009061003",
    "company": "토스",
-   "title": "AI 플랫폼 엔지니어 (Retrieval) (AI Platform Engineer)",
+   "title": "AI Platform Engineer (Retrieval)",
    "category": "IT운영/플랫폼",
    "senior": false,
    "location": "Seoul",
@@ -4324,7 +4279,7 @@
   {
    "id": "toss:all:8007436003",
    "company": "토스",
-   "title": "AI 플랫폼 엔지니어 (Infra) (AI Platform Engineer)",
+   "title": "AI Platform Engineer (Infra)",
    "category": "IT운영/플랫폼",
    "senior": false,
    "location": "Seoul",
@@ -4354,7 +4309,7 @@
   {
    "id": "toss:all:8003265003",
    "company": "토스",
-   "title": "인프라 전략 매니저 (Infra Strategy Manager)",
+   "title": "Infra Strategy Manager",
    "category": "클라우드/인프라",
    "senior": true,
    "location": "Seoul",
@@ -4699,7 +4654,7 @@
   {
    "id": "toss:all:7986152003",
    "company": "토스",
-   "title": "AI 플랫폼 엔지니어 (Inference Pipeline) (AI Platform Engineer)",
+   "title": "AI Platform Engineer (Inference Pipeline)",
    "category": "IT운영/플랫폼",
    "senior": false,
    "location": "Seoul",
@@ -4714,7 +4669,7 @@
   {
    "id": "toss:all:7986136003",
    "company": "토스증권",
-   "title": "서버 개발자 (Japan Product) (Server Developer)",
+   "title": "Server Developer (Japan Product)",
    "category": "백엔드",
    "senior": false,
    "location": "Seoul",
@@ -4819,7 +4774,7 @@
   {
    "id": "toss:all:7984081003",
    "company": "토스",
-   "title": "서버 개발자 (Commerce - SRE) (Server Developer)",
+   "title": "Server Developer (Commerce - SRE)",
    "category": "클라우드/인프라",
    "senior": false,
    "location": "Seoul",
@@ -4864,7 +4819,7 @@
   {
    "id": "toss:all:7980054003",
    "company": "토스페이먼츠",
-   "title": "서버 개발자 (TCP·전문통신) (Server Developer)",
+   "title": "Server Developer (TCP·전문통신)",
    "category": "백엔드",
    "senior": false,
    "location": "Seoul",
@@ -4909,7 +4864,7 @@
   {
    "id": "toss:all:7977821003",
    "company": "토스",
-   "title": "서버 개발자 (Platform) (Server Developer)",
+   "title": "Server Developer (Platform)",
    "category": "백엔드",
    "senior": false,
    "location": "Seoul",
@@ -4937,21 +4892,6 @@
    "deadline": null
   },
   {
-   "id": "greenhouse:mongodb:8152623",
-   "company": "MongoDB",
-   "title": "Senior Solutions Architect",
-   "category": "클라우드/인프라",
-   "senior": true,
-   "location": "Singapore",
-   "region": "싱가포르",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8152623",
-   "posted": "2026-08-25",
-   "firstSeen": "2026-11-08",
-   "source": "greenhouse",
-   "foreign": true,
-   "deadline": null
-  },
-  {
    "id": "greenhouse:mongodb:8120181",
    "company": "MongoDB",
    "title": "Senior Solutions Architect",
@@ -4967,18 +4907,18 @@
    "deadline": null
   },
   {
-   "id": "greenhouse:coupang:8118861",
-   "company": "쿠팡",
-   "title": "Sr. Director, Back-End Engineering",
-   "category": "백엔드",
+   "id": "greenhouse:mongodb:8152623",
+   "company": "MongoDB",
+   "title": "Senior Solutions Architect (Thai Speaking)",
+   "category": "클라우드/인프라",
    "senior": true,
-   "location": "Seoul, South Korea",
-   "region": "한국",
-   "url": "https://job-boards.greenhouse.io/coupang/jobs/8118861",
-   "posted": "2026-08-23",
+   "location": "Singapore",
+   "region": "싱가포르",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8152623",
+   "posted": "2026-08-25",
    "firstSeen": "2026-11-08",
    "source": "greenhouse",
-   "foreign": false,
+   "foreign": true,
    "deadline": null
   },
   {
@@ -4990,6 +4930,21 @@
    "location": "Seoul, South Korea",
    "region": "한국",
    "url": "https://job-boards.greenhouse.io/coupang/jobs/8118859",
+   "posted": "2026-08-23",
+   "firstSeen": "2026-11-08",
+   "source": "greenhouse",
+   "foreign": false,
+   "deadline": null
+  },
+  {
+   "id": "greenhouse:coupang:8118861",
+   "company": "쿠팡",
+   "title": "Sr. Director, Back-End Engineering",
+   "category": "백엔드",
+   "senior": true,
+   "location": "Seoul, South Korea",
+   "region": "한국",
+   "url": "https://job-boards.greenhouse.io/coupang/jobs/8118861",
    "posted": "2026-08-23",
    "firstSeen": "2026-11-08",
    "source": "greenhouse",
@@ -5479,7 +5434,7 @@
   {
    "id": "toss:all:7798373003",
    "company": "토스",
-   "title": "콜 인프라 엔지니어 (IPCC, AICC 구축 운영) (Call Infra Engineer)",
+   "title": "Call Infra Engineer (IPCC, AICC 구축 운영)",
    "category": "클라우드/인프라",
    "senior": false,
    "location": "Seoul",
@@ -5674,7 +5629,7 @@
   {
    "id": "toss:all:7786567003",
    "company": "토스",
-   "title": "AI 플랫폼 엔지니어 (Serving) (AI Platform Engineer)",
+   "title": "AI Platform Engineer (Serving)",
    "category": "IT운영/플랫폼",
    "senior": false,
    "location": "Seoul",
@@ -5974,7 +5929,7 @@
   {
    "id": "toss:all:7757550003",
    "company": "토스뱅크",
-   "title": "DevOps 엔지니어 (DevOps Engineer)",
+   "title": "DevOps Engineer",
    "category": "클라우드/인프라",
    "senior": false,
    "location": "Seoul",
@@ -6092,21 +6047,6 @@
    "deadline": null
   },
   {
-   "id": "toss:all:7734083003",
-   "company": "토스",
-   "title": "Node.js 개발자 (Node.js Developer)",
-   "category": "소프트웨어",
-   "senior": false,
-   "location": "Seoul",
-   "region": "한국",
-   "url": "https://toss.im/career/job-detail?gh_jid=7734083003",
-   "posted": "2026-05-13",
-   "firstSeen": "2026-11-08",
-   "source": "toss",
-   "foreign": false,
-   "deadline": null
-  },
-  {
    "id": "ashby:airwallex:a532b09a-bfdc-4537-8bb7-d1c35f5dc0bc",
    "company": "Airwallex",
    "title": "Senior Software Engineer, Risk",
@@ -6139,7 +6079,7 @@
   {
    "id": "toss:all:7719156003",
    "company": "토스증권",
-   "title": "IDC 인프라 엔지니어 (Network & System) (IDC Infrastructure Engineer)",
+   "title": "IDC Infrastructure Engineer (Network & System)",
    "category": "클라우드/인프라",
    "senior": false,
    "location": "Seoul",
@@ -6184,7 +6124,7 @@
   {
    "id": "toss:all:7702581003",
    "company": "토스뱅크",
-   "title": "AIOps 플랫폼 엔지니어 (AIOps Platform Engineer)",
+   "title": "AIOps Platform Engineer",
    "category": "IT운영/플랫폼",
    "senior": false,
    "location": "Seoul",
@@ -6212,14 +6152,14 @@
    "deadline": null
   },
   {
-   "id": "toss:all:7696445003",
-   "company": "토스증권",
-   "title": "서버 개발자 (Market Platform) (Server Developer)",
+   "id": "toss:all:7695933003",
+   "company": "토스뱅크",
+   "title": "Server Developer (여신)",
    "category": "백엔드",
    "senior": false,
    "location": "Seoul",
    "region": "한국",
-   "url": "https://toss.im/career/job-detail?gh_jid=7696445003",
+   "url": "https://toss.im/career/job-detail?gh_jid=7695933003",
    "posted": "2026-04-10",
    "firstSeen": "2026-11-08",
    "source": "toss",
@@ -6227,14 +6167,14 @@
    "deadline": null
   },
   {
-   "id": "toss:all:7695933003",
-   "company": "토스뱅크",
-   "title": "서버 개발자 (여신) (Server Developer)",
+   "id": "toss:all:7696445003",
+   "company": "토스증권",
+   "title": "Server Developer (Market Platform)",
    "category": "백엔드",
    "senior": false,
    "location": "Seoul",
    "region": "한국",
-   "url": "https://toss.im/career/job-detail?gh_jid=7695933003",
+   "url": "https://toss.im/career/job-detail?gh_jid=7696445003",
    "posted": "2026-04-10",
    "firstSeen": "2026-11-08",
    "source": "toss",
@@ -6319,7 +6259,7 @@
   {
    "id": "toss:all:7646941003",
    "company": "토스",
-   "title": "AI 플랫폼 엔지니어 (Platform) (AI Platform Engineer)",
+   "title": "AI Platform Engineer (Platform)",
    "category": "IT운영/플랫폼",
    "senior": false,
    "location": "Seoul",
@@ -6422,21 +6362,6 @@
    "deadline": null
   },
   {
-   "id": "toss:all:7571171003",
-   "company": "토스증권",
-   "title": "Node.js 개발자 (Node.js Developer)",
-   "category": "소프트웨어",
-   "senior": false,
-   "location": "Seoul",
-   "region": "한국",
-   "url": "https://toss.im/career/job-detail?gh_jid=7571171003",
-   "posted": "2025-12-23",
-   "firstSeen": "2026-11-08",
-   "source": "toss",
-   "foreign": false,
-   "deadline": null
-  },
-  {
    "id": "greenhouse:agoda:7417982",
    "company": "Agoda",
    "title": "Engineering Manager – Devops (Bangkok based, relocation provided)",
@@ -6484,7 +6409,7 @@
   {
    "id": "toss:all:7528489003",
    "company": "토스플레이스",
-   "title": "DevOps 엔지니어 (DevOps Engineer)",
+   "title": "DevOps Engineer",
    "category": "클라우드/인프라",
    "senior": false,
    "location": "Seoul",
@@ -6617,21 +6542,6 @@
    "deadline": null
   },
   {
-   "id": "toss:all:6679884003",
-   "company": "토스플레이스",
-   "title": "Node.js 개발자 (Node.js Developer)",
-   "category": "소프트웨어",
-   "senior": false,
-   "location": "Seoul",
-   "region": "한국",
-   "url": "https://toss.im/career/job-detail?gh_jid=6679884003",
-   "posted": "2025-08-12",
-   "firstSeen": "2026-11-08",
-   "source": "toss",
-   "foreign": false,
-   "deadline": null
-  },
-  {
    "id": "greenhouse:okx:6664617003",
    "company": "OKX",
    "title": "Senior Staff Software Engineer, Trading Service (Retail Trading)",
@@ -6739,7 +6649,7 @@
   {
    "id": "toss:all:6620395003",
    "company": "토스",
-   "title": "네트워크 소프트웨어 엔지니어 (Network Software Engineer)",
+   "title": "Network Software Engineer",
    "category": "소프트웨어",
    "senior": false,
    "location": "Seoul",
@@ -6799,7 +6709,7 @@
   {
    "id": "toss:all:6600650003",
    "company": "토스뱅크",
-   "title": "ML 백엔드 엔지니어 (ML Backend Engineer)",
+   "title": "ML Backend Engineer",
    "category": "백엔드",
    "senior": false,
    "location": "Seoul",
@@ -6887,21 +6797,6 @@
    "deadline": null
   },
   {
-   "id": "toss:all:6434513003",
-   "company": "토스뱅크",
-   "title": "재무 데이터 시스템 개발자 (Finance Data System Developer)",
-   "category": "소프트웨어",
-   "senior": false,
-   "location": "Seoul",
-   "region": "한국",
-   "url": "https://toss.im/career/job-detail?gh_jid=6434513003",
-   "posted": "2025-02-13",
-   "firstSeen": "2026-11-08",
-   "source": "toss",
-   "foreign": false,
-   "deadline": null
-  },
-  {
    "id": "greenhouse:canonical:6189337",
    "company": "Canonical",
    "title": "Embedded Linux Senior Software Engineer - Optimisation",
@@ -6979,7 +6874,7 @@
   {
    "id": "toss:all:6288478003",
    "company": "토스",
-   "title": "서버 개발자 (생산성) (Server Developer)",
+   "title": "Server Developer (Productivity)",
    "category": "백엔드",
    "senior": false,
    "location": "Seoul",
@@ -7024,7 +6919,7 @@
   {
    "id": "toss:all:6085421003",
    "company": "토스",
-   "title": "서버 개발자 (Commerce) (Server Developer)",
+   "title": "Server Developer (Commerce)",
    "category": "백엔드",
    "senior": false,
    "location": "Seoul",
@@ -7054,7 +6949,7 @@
   {
    "id": "toss:all:6027071003",
    "company": "토스인컴",
-   "title": "서버 개발자 (Product) (Server Developer)",
+   "title": "Server Developer (Product)",
    "category": "백엔드",
    "senior": false,
    "location": "Seoul",
@@ -7099,7 +6994,7 @@
   {
    "id": "toss:all:5939812003",
    "company": "토스뱅크",
-   "title": "서버 개발자 (코어뱅킹) (Server Developer)",
+   "title": "Server Developer (계정계)",
    "category": "백엔드",
    "senior": false,
    "location": "Seoul",
@@ -7159,7 +7054,7 @@
   {
    "id": "toss:all:5863983003",
    "company": "토스증권",
-   "title": "서버 개발자 (FEP) (Server Developer)",
+   "title": "Server Developer (FEP)",
    "category": "백엔드",
    "senior": false,
    "location": "Seoul",
@@ -7279,7 +7174,7 @@
   {
    "id": "toss:all:5571302003",
    "company": "토스페이먼츠",
-   "title": "서버 개발자 (3년 이하) (Server Developer)",
+   "title": "Server Developer (3년 이하)",
    "category": "백엔드",
    "senior": false,
    "location": "Seoul",
@@ -7384,7 +7279,7 @@
   {
    "id": "toss:all:5191524003",
    "company": "토스플레이스",
-   "title": "서버 개발자 (Platform) (Server Developer)",
+   "title": "Server Developer (Platform)",
    "category": "백엔드",
    "senior": false,
    "location": "Seoul",
@@ -7399,7 +7294,7 @@
   {
    "id": "toss:all:5147498003",
    "company": "토스플레이스",
-   "title": "서버 개발자 (Product) (Server Developer)",
+   "title": "Server Developer (Product)",
    "category": "백엔드",
    "senior": false,
    "location": "Seoul",
@@ -7459,7 +7354,7 @@
   {
    "id": "toss:all:5028079003",
    "company": "토스페이먼츠",
-   "title": "서버 개발자 (3년 이상) (Server Developer)",
+   "title": "Server Developer (3년 이상)",
    "category": "백엔드",
    "senior": false,
    "location": "Seoul",
@@ -7594,7 +7489,7 @@
   {
    "id": "toss:all:4542935003",
    "company": "토스뱅크",
-   "title": "서버 개발자 (Product Foundation) (Server Developer)",
+   "title": "Server Developer (Product Foundation)",
    "category": "백엔드",
    "senior": false,
    "location": "Seoul",
@@ -7609,7 +7504,7 @@
   {
    "id": "toss:all:4521687003",
    "company": "토스뱅크",
-   "title": "서버 개발자 (Platform) (Server Developer)",
+   "title": "Server Developer (Platform)",
    "category": "백엔드",
    "senior": false,
    "location": "Seoul",
@@ -7669,7 +7564,7 @@
   {
    "id": "toss:all:4168349003",
    "company": "토스증권",
-   "title": "서버 개발자 (Platform) (Server Developer)",
+   "title": "Server Developer (Platform)",
    "category": "백엔드",
    "senior": false,
    "location": "Seoul",
@@ -7684,7 +7579,7 @@
   {
    "id": "toss:all:4112875003",
    "company": "토스페이먼츠",
-   "title": "서버 개발자 (SRE) (Server Developer)",
+   "title": "Server Developer (SRE)",
    "category": "클라우드/인프라",
    "senior": false,
    "location": "Seoul",
@@ -7699,7 +7594,7 @@
   {
    "id": "toss:all:4071151003",
    "company": "토스",
-   "title": "DevOps 엔지니어 (DevOps Engineer)",
+   "title": "DevOps Engineer",
    "category": "클라우드/인프라",
    "senior": false,
    "location": "Seoul",
@@ -7714,7 +7609,7 @@
   {
    "id": "toss:all:4076131003",
    "company": "토스인슈어런스",
-   "title": "서버 개발자 (Platform/Product) (Server Developer)",
+   "title": "Server Developer (Platform/Product)",
    "category": "백엔드",
    "senior": false,
    "location": "Seoul",
@@ -7727,24 +7622,9 @@
    "deadline": null
   },
   {
-   "id": "toss:all:4071141003",
-   "company": "토스",
-   "title": "서버 개발자 (Product) (Server Developer)",
-   "category": "백엔드",
-   "senior": false,
-   "location": "Seoul",
-   "region": "한국",
-   "url": "https://toss.im/career/job-detail?gh_jid=4071141003",
-   "posted": "2020-06-25",
-   "firstSeen": "2026-11-08",
-   "source": "toss",
-   "foreign": false,
-   "deadline": null
-  },
-  {
    "id": "toss:all:4076109003",
    "company": "토스뱅크",
-   "title": "서버 개발자 (Product) (Server Developer)",
+   "title": "Server Developer (Product)",
    "category": "백엔드",
    "senior": false,
    "location": "Seoul",
@@ -7759,12 +7639,27 @@
   {
    "id": "toss:all:4076140003",
    "company": "토스증권",
-   "title": "서버 개발자 (Product) (Server Developer)",
+   "title": "Server Developer (Product)",
    "category": "백엔드",
    "senior": false,
    "location": "Seoul",
    "region": "한국",
    "url": "https://toss.im/career/job-detail?gh_jid=4076140003",
+   "posted": "2020-06-25",
+   "firstSeen": "2026-11-08",
+   "source": "toss",
+   "foreign": false,
+   "deadline": null
+  },
+  {
+   "id": "toss:all:4071141003",
+   "company": "토스",
+   "title": "Server Developer (Product)",
+   "category": "백엔드",
+   "senior": false,
+   "location": "Seoul",
+   "region": "한국",
+   "url": "https://toss.im/career/job-detail?gh_jid=4071141003",
    "posted": "2020-06-25",
    "firstSeen": "2026-11-08",
    "source": "toss",
@@ -8065,21 +7960,6 @@
    "location": "Korea",
    "region": "한국",
    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=99",
-   "posted": null,
-   "firstSeen": "2026-11-08",
-   "source": "hyundai",
-   "foreign": false,
-   "deadline": "2026-12-31"
-  },
-  {
-   "id": "hyundai:all:2026-N2-224",
-   "company": "현대자동차",
-   "title": "[AVP] 모빌리티 서비스 Software Engineer for Map",
-   "category": "소프트웨어",
-   "senior": false,
-   "location": "Korea",
-   "region": "한국",
-   "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=224",
    "posted": null,
    "firstSeen": "2026-11-08",
    "source": "hyundai",
