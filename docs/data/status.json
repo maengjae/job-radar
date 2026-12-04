@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T06:44+09:00",
+ "updatedAt": "2026-12-04T20:12+09:00",
  "sources": [
   {
    "company": "Mercari",
@@ -13,7 +13,7 @@
    "company": "Mercari",
    "ats": "workable",
    "board": "mercari",
-   "total": 142,
+   "total": 141,
    "kept": 22,
    "ok": true
   },
@@ -29,7 +29,7 @@
    "company": "Woven by Toyota",
    "ats": "lever",
    "board": "woven-by-toyota",
-   "total": 146,
+   "total": 148,
    "kept": 12,
    "ok": true
   },
@@ -53,7 +53,7 @@
    "company": "Stripe",
    "ats": "greenhouse",
    "board": "stripe",
-   "total": 760,
+   "total": 758,
    "kept": 10,
    "ok": true
   },
@@ -61,7 +61,7 @@
    "company": "Cloudflare",
    "ats": "greenhouse",
    "board": "cloudflare",
-   "total": 543,
+   "total": 539,
    "kept": 0,
    "ok": true
   },
@@ -69,7 +69,7 @@
    "company": "Datadog",
    "ats": "greenhouse",
    "board": "datadog",
-   "total": 386,
+   "total": 387,
    "kept": 0,
    "ok": true
   },
@@ -77,15 +77,15 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "board": "databricks",
-   "total": 864,
-   "kept": 21,
+   "total": 858,
+   "kept": 20,
    "ok": true
   },
   {
    "company": "MongoDB",
    "ats": "greenhouse",
    "board": "mongodb",
-   "total": 433,
+   "total": 428,
    "kept": 7,
    "ok": true
   },
@@ -93,7 +93,7 @@
    "company": "Twilio",
    "ats": "greenhouse",
    "board": "twilio",
-   "total": 110,
+   "total": 105,
    "kept": 0,
    "ok": true
   },
@@ -101,7 +101,7 @@
    "company": "GitLab",
    "ats": "greenhouse",
    "board": "gitlab",
-   "total": 239,
+   "total": 235,
    "kept": 4,
    "ok": true
   },
@@ -109,7 +109,7 @@
    "company": "Coinbase",
    "ats": "greenhouse",
    "board": "coinbase",
-   "total": 261,
+   "total": 264,
    "kept": 1,
    "ok": true
   },
@@ -117,7 +117,7 @@
    "company": "Okta",
    "ats": "greenhouse",
    "board": "okta",
-   "total": 367,
+   "total": 365,
    "kept": 0,
    "ok": true
   },
@@ -125,7 +125,7 @@
    "company": "Airwallex",
    "ats": "ashby",
    "board": "airwallex",
-   "total": 516,
+   "total": 514,
    "kept": 37,
    "ok": true
   },
@@ -141,7 +141,7 @@
    "company": "Canva",
    "ats": "smartrecruiters",
    "board": "Canva",
-   "total": 33,
+   "total": 35,
    "kept": 0,
    "ok": true
   },
@@ -157,16 +157,16 @@
    "company": "쿠팡",
    "ats": "greenhouse",
    "board": "coupang",
-   "total": 659,
-   "kept": 30,
+   "total": 663,
+   "kept": 31,
    "ok": true
   },
   {
    "company": "Agoda",
    "ats": "greenhouse",
    "board": "agoda",
-   "total": 325,
-   "kept": 19,
+   "total": 330,
+   "kept": 20,
    "ok": true
   },
   {
@@ -181,7 +181,7 @@
    "company": "당근",
    "ats": "greenhouse",
    "board": "daangn",
-   "total": 44,
+   "total": 45,
    "kept": 15,
    "ok": true
   },
@@ -189,7 +189,7 @@
    "company": "무신사",
    "ats": "ashby",
    "board": "musinsa",
-   "total": 4,
+   "total": 0,
    "kept": 0,
    "ok": true
   },
@@ -197,8 +197,8 @@
    "company": "Binance",
    "ats": "greenhouse",
    "board": "binance",
-   "total": 231,
-   "kept": 16,
+   "total": 224,
+   "kept": 17,
    "ok": true
   },
   {
@@ -206,14 +206,14 @@
    "ats": "greenhouse",
    "board": "bybit",
    "total": 157,
-   "kept": 25,
+   "kept": 24,
    "ok": true
   },
   {
    "company": "OKX",
    "ats": "greenhouse",
    "board": "okx",
-   "total": 401,
+   "total": 402,
    "kept": 53,
    "ok": true
   },
@@ -221,7 +221,7 @@
    "company": "Crypto.com",
    "ats": "lever",
    "board": "crypto",
-   "total": 103,
+   "total": 102,
    "kept": 3,
    "ok": true
   },
@@ -245,7 +245,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "board": "openai",
-   "total": 883,
+   "total": 885,
    "kept": 15,
    "ok": true
   },
@@ -253,7 +253,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "board": "anthropic",
-   "total": 647,
+   "total": 650,
    "kept": 0,
    "ok": true
   },
@@ -261,15 +261,15 @@
    "company": "Snowflake",
    "ats": "ashby",
    "board": "snowflake",
-   "total": 394,
-   "kept": 1,
+   "total": 393,
+   "kept": 2,
    "ok": true
   },
   {
    "company": "Elastic",
    "ats": "greenhouse",
    "board": "elastic",
-   "total": 367,
+   "total": 370,
    "kept": 3,
    "ok": true
   },
@@ -277,7 +277,7 @@
    "company": "토스",
    "ats": "toss",
    "board": "all",
-   "total": 483,
+   "total": 479,
    "kept": 69,
    "ok": true
   },
@@ -309,7 +309,7 @@
    "company": "Bosch",
    "ats": "smartrecruiters",
    "board": "BoschGroup|kr",
-   "total": 6,
+   "total": 4,
    "kept": 0,
    "ok": true
   },
@@ -398,7 +398,7 @@
    "company": "NAVER",
    "ats": "naver",
    "board": "all",
-   "total": 36,
+   "total": 38,
    "kept": 3,
    "ok": true
   },
@@ -422,7 +422,7 @@
    "company": "LG",
    "ats": "lg",
    "board": "all",
-   "total": 71,
+   "total": 70,
    "kept": 14,
    "ok": true
   },
@@ -430,15 +430,15 @@
    "company": "SK",
    "ats": "sk",
    "board": "all",
-   "total": 132,
-   "kept": 20,
+   "total": 137,
+   "kept": 21,
    "ok": true
   },
   {
    "company": "한화",
    "ats": "hanwha",
    "board": "all",
-   "total": 51,
+   "total": 52,
    "kept": 2,
    "ok": true
   },
@@ -446,7 +446,7 @@
    "company": "현대자동차",
    "ats": "hyundai",
    "board": "all",
-   "total": 87,
+   "total": 88,
    "kept": 18,
    "ok": true
   },
@@ -454,7 +454,7 @@
    "company": "CJ",
    "ats": "cj",
    "board": "all",
-   "total": 124,
+   "total": 126,
    "kept": 17,
    "ok": true
   },
