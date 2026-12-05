@@ -1,6 +1,21 @@
 {
- "updatedAt": "2026-12-04T20:12+09:00",
+ "updatedAt": "2026-12-05T12:46+09:00",
  "jobs": [
+  {
+   "id": "kakaobank:all:274478",
+   "company": "카카오뱅크",
+   "title": "여신업무 도메인 개발자",
+   "category": "소프트웨어",
+   "senior": false,
+   "location": "Korea",
+   "region": "한국",
+   "url": "https://recruit.kakaobank.com/jobs/274478",
+   "posted": "2026-12-03",
+   "firstSeen": "2026-12-05",
+   "source": "kakaobank",
+   "foreign": false,
+   "deadline": "2026-12-24"
+  },
   {
    "id": "ashby:airwallex:97b1fb70-efd9-4331-87aa-1f9046dba31b",
    "company": "Airwallex",
@@ -1022,21 +1037,6 @@
    "deadline": null
   },
   {
-   "id": "greenhouse:elastic:8382575",
-   "company": "Elastic",
-   "title": "Principal Solution Architect",
-   "category": "클라우드/인프라",
-   "senior": true,
-   "location": "Indonesia",
-   "region": "아시아 기타",
-   "url": "https://jobs.elastic.co/jobs?gh_jid=8382575&gh_jid=8382575",
-   "posted": "2026-11-20",
-   "firstSeen": "2026-11-21",
-   "source": "greenhouse",
-   "foreign": true,
-   "deadline": null
-  },
-  {
    "id": "greenhouse:elastic:8382577",
    "company": "Elastic",
    "title": "Principal Solution Architect",
@@ -1045,6 +1045,21 @@
    "location": "Seoul, South Korea",
    "region": "한국",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8382577&gh_jid=8382577",
+   "posted": "2026-11-20",
+   "firstSeen": "2026-11-21",
+   "source": "greenhouse",
+   "foreign": true,
+   "deadline": null
+  },
+  {
+   "id": "greenhouse:elastic:8382575",
+   "company": "Elastic",
+   "title": "Principal Solution Architect",
+   "category": "클라우드/인프라",
+   "senior": true,
+   "location": "Indonesia",
+   "region": "아시아 기타",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8382575&gh_jid=8382575",
    "posted": "2026-11-20",
    "firstSeen": "2026-11-21",
    "source": "greenhouse",
@@ -1784,21 +1799,6 @@
    "firstSeen": "2026-11-13",
    "source": "greenhouse",
    "foreign": false,
-   "deadline": null
-  },
-  {
-   "id": "greenhouse:binance:5025783101",
-   "company": "Binance",
-   "title": "Full Stack Engineer - Recommendation Engine (APAC Remote)",
-   "category": "소프트웨어",
-   "senior": false,
-   "location": "Hong Kong; Japan; Singapore; Taiwan",
-   "region": "일본",
-   "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5025783101",
-   "posted": "2026-11-12",
-   "firstSeen": "2026-11-13",
-   "source": "greenhouse",
-   "foreign": true,
    "deadline": null
   },
   {
@@ -3617,21 +3617,6 @@
    "deadline": null
   },
   {
-   "id": "workable:smartnews:B7576C4848",
-   "company": "SmartNews",
-   "title": "Senior Software Engineer, Mobile Foundation",
-   "category": "소프트웨어",
-   "senior": true,
-   "location": "Shibuya, Tokyo, Japan",
-   "region": "일본",
-   "url": "https://apply.workable.com/j/B7576C4848",
-   "posted": "2026-10-29",
-   "firstSeen": "2026-11-08",
-   "source": "workable",
-   "foreign": true,
-   "deadline": null
-  },
-  {
    "id": "greenhouse:mongodb:8331146",
    "company": "MongoDB",
    "title": "Senior Solutions Architect (Public Sector)",
@@ -4709,21 +4694,6 @@
    "firstSeen": "2026-11-08",
    "source": "greenhouse",
    "foreign": true,
-   "deadline": null
-  },
-  {
-   "id": "toss:all:7985105003",
-   "company": "토스증권",
-   "title": "Site Reliability Engineer",
-   "category": "클라우드/인프라",
-   "senior": false,
-   "location": "Seoul",
-   "region": "한국",
-   "url": "https://toss.im/career/job-detail?gh_jid=7985105003",
-   "posted": "2026-09-03",
-   "firstSeen": "2026-11-08",
-   "source": "toss",
-   "foreign": false,
    "deadline": null
   },
   {
@@ -7502,14 +7472,14 @@
    "deadline": null
   },
   {
-   "id": "toss:all:4076109003",
-   "company": "토스뱅크",
+   "id": "toss:all:4071141003",
+   "company": "토스",
    "title": "Server Developer (Product)",
    "category": "백엔드",
    "senior": false,
    "location": "Seoul",
    "region": "한국",
-   "url": "https://toss.im/career/job-detail?gh_jid=4076109003",
+   "url": "https://toss.im/career/job-detail?gh_jid=4071141003",
    "posted": "2020-06-25",
    "firstSeen": "2026-11-08",
    "source": "toss",
@@ -7532,14 +7502,14 @@
    "deadline": null
   },
   {
-   "id": "toss:all:4071141003",
-   "company": "토스",
+   "id": "toss:all:4076109003",
+   "company": "토스뱅크",
    "title": "Server Developer (Product)",
    "category": "백엔드",
    "senior": false,
    "location": "Seoul",
    "region": "한국",
-   "url": "https://toss.im/career/job-detail?gh_jid=4071141003",
+   "url": "https://toss.im/career/job-detail?gh_jid=4076109003",
    "posted": "2020-06-25",
    "firstSeen": "2026-11-08",
    "source": "toss",
