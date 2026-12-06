@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T12:46+09:00",
+ "updatedAt": "2026-12-06T12:25+09:00",
  "jobs": [
   {
    "id": "kakaobank:all:274478",
@@ -1037,21 +1037,6 @@
    "deadline": null
   },
   {
-   "id": "greenhouse:elastic:8382577",
-   "company": "Elastic",
-   "title": "Principal Solution Architect",
-   "category": "클라우드/인프라",
-   "senior": true,
-   "location": "Seoul, South Korea",
-   "region": "한국",
-   "url": "https://jobs.elastic.co/jobs?gh_jid=8382577&gh_jid=8382577",
-   "posted": "2026-11-20",
-   "firstSeen": "2026-11-21",
-   "source": "greenhouse",
-   "foreign": true,
-   "deadline": null
-  },
-  {
    "id": "greenhouse:elastic:8382575",
    "company": "Elastic",
    "title": "Principal Solution Architect",
@@ -1060,6 +1045,21 @@
    "location": "Indonesia",
    "region": "아시아 기타",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8382575&gh_jid=8382575",
+   "posted": "2026-11-20",
+   "firstSeen": "2026-11-21",
+   "source": "greenhouse",
+   "foreign": true,
+   "deadline": null
+  },
+  {
+   "id": "greenhouse:elastic:8382577",
+   "company": "Elastic",
+   "title": "Principal Solution Architect",
+   "category": "클라우드/인프라",
+   "senior": true,
+   "location": "Seoul, South Korea",
+   "region": "한국",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8382577&gh_jid=8382577",
    "posted": "2026-11-20",
    "firstSeen": "2026-11-21",
    "source": "greenhouse",
@@ -1157,21 +1157,6 @@
    "deadline": null
   },
   {
-   "id": "greenhouse:coupang:8401284",
-   "company": "쿠팡",
-   "title": "Staff, Backend Engineer (Monetization) - Coupang Play",
-   "category": "백엔드",
-   "senior": true,
-   "location": "Singapore",
-   "region": "싱가포르",
-   "url": "https://job-boards.greenhouse.io/coupang/jobs/8401284",
-   "posted": "2026-11-18",
-   "firstSeen": "2026-11-19",
-   "source": "greenhouse",
-   "foreign": false,
-   "deadline": null
-  },
-  {
    "id": "greenhouse:coupang:8394940",
    "company": "쿠팡",
    "title": "Staff, Backend Engineer (Monetization) - Coupang Play",
@@ -1180,6 +1165,21 @@
    "location": "Seoul, South Korea",
    "region": "한국",
    "url": "https://job-boards.greenhouse.io/coupang/jobs/8394940",
+   "posted": "2026-11-18",
+   "firstSeen": "2026-11-19",
+   "source": "greenhouse",
+   "foreign": false,
+   "deadline": null
+  },
+  {
+   "id": "greenhouse:coupang:8401284",
+   "company": "쿠팡",
+   "title": "Staff, Backend Engineer (Monetization) - Coupang Play",
+   "category": "백엔드",
+   "senior": true,
+   "location": "Singapore",
+   "region": "싱가포르",
+   "url": "https://job-boards.greenhouse.io/coupang/jobs/8401284",
    "posted": "2026-11-18",
    "firstSeen": "2026-11-19",
    "source": "greenhouse",
@@ -5237,21 +5237,6 @@
    "deadline": null
   },
   {
-   "id": "greenhouse:okx:7749092003",
-   "company": "OKX",
-   "title": "Senior Java Backend Engineer — Asset & Earn",
-   "category": "백엔드",
-   "senior": true,
-   "location": "Hong Kong, Hong Kong SAR",
-   "region": "아시아 기타",
-   "url": "https://job-boards.greenhouse.io/okx/jobs/7749092003",
-   "posted": "2026-07-17",
-   "firstSeen": "2026-11-08",
-   "source": "greenhouse",
-   "foreign": true,
-   "deadline": null
-  },
-  {
    "id": "greenhouse:okx:7749091003",
    "company": "OKX",
    "title": "Senior Java Backend Engineer — Asset & Earn",
@@ -5260,6 +5245,21 @@
    "location": "Hong Kong, Hong Kong SAR; Singapore, Singapore",
    "region": "싱가포르",
    "url": "https://job-boards.greenhouse.io/okx/jobs/7749091003",
+   "posted": "2026-07-17",
+   "firstSeen": "2026-11-08",
+   "source": "greenhouse",
+   "foreign": true,
+   "deadline": null
+  },
+  {
+   "id": "greenhouse:okx:7749092003",
+   "company": "OKX",
+   "title": "Senior Java Backend Engineer — Asset & Earn",
+   "category": "백엔드",
+   "senior": true,
+   "location": "Hong Kong, Hong Kong SAR",
+   "region": "아시아 기타",
+   "url": "https://job-boards.greenhouse.io/okx/jobs/7749092003",
    "posted": "2026-07-17",
    "firstSeen": "2026-11-08",
    "source": "greenhouse",
@@ -5432,21 +5432,6 @@
    "deadline": null
   },
   {
-   "id": "greenhouse:okx:7777031003",
-   "company": "OKX",
-   "title": "Senior Staff Software Engineer, Mobile Infrastructure",
-   "category": "클라우드/인프라",
-   "senior": true,
-   "location": "Singapore, Singapore",
-   "region": "싱가포르",
-   "url": "https://job-boards.greenhouse.io/okx/jobs/7777031003",
-   "posted": "2026-06-29",
-   "firstSeen": "2026-11-08",
-   "source": "greenhouse",
-   "foreign": true,
-   "deadline": null
-  },
-  {
    "id": "greenhouse:okx:7777032003",
    "company": "OKX",
    "title": "Senior Staff Software Engineer, Mobile Infrastructure",
@@ -5455,6 +5440,21 @@
    "location": "Hong Kong, Hong Kong SAR",
    "region": "아시아 기타",
    "url": "https://job-boards.greenhouse.io/okx/jobs/7777032003",
+   "posted": "2026-06-29",
+   "firstSeen": "2026-11-08",
+   "source": "greenhouse",
+   "foreign": true,
+   "deadline": null
+  },
+  {
+   "id": "greenhouse:okx:7777031003",
+   "company": "OKX",
+   "title": "Senior Staff Software Engineer, Mobile Infrastructure",
+   "category": "클라우드/인프라",
+   "senior": true,
+   "location": "Singapore, Singapore",
+   "region": "싱가포르",
+   "url": "https://job-boards.greenhouse.io/okx/jobs/7777031003",
    "posted": "2026-06-29",
    "firstSeen": "2026-11-08",
    "source": "greenhouse",
