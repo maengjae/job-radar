@@ -14,7 +14,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: sync-resume
+  group: repo-commit   # 공고 갱신과 같은 그룹: 동시에 push하지 않도록
   cancel-in-progress: false
 
 jobs:

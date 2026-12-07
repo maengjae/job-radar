@@ -6,13 +6,13 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["sources.json", "scripts/**", "docs/data/curated.json"]
+    paths: ["sources.json", "scripts/collect.py", "docs/data/curated.json"]
 
 permissions:
   contents: write
 
 concurrency:
-  group: update-jobs
+  group: repo-commit   # 이력서 동기화와 같은 그룹: 동시에 push하지 않도록
   cancel-in-progress: false
 
 jobs:
@@ -34,5 +34,6 @@ jobs:
             echo "변경 없음"
           else
             git commit -m "공고 갱신 $(TZ=Asia/Seoul date +%F)"
+            git pull --rebase
             git push
           fi
