@@ -67,6 +67,36 @@
    ]
   },
   {
+   "name": "ServiceNow 파트너·컨설팅",
+   "sites": [
+    {
+     "name": "Deloitte 안진",
+     "url": "https://www.deloitte.com/kr/ko/careers.html",
+     "note": "ServiceNow 파트너, 국내 컨설팅"
+    },
+    {
+     "name": "EY한영",
+     "url": "https://www.ey.com/ko_kr/careers",
+     "note": "ServiceNow 파트너, 국내 컨설팅"
+    },
+    {
+     "name": "삼정KPMG",
+     "url": "https://kpmg.com/kr/ko/home/careers.html",
+     "note": "ServiceNow 파트너, 국내 컨설팅"
+    },
+    {
+     "name": "현대오토에버",
+     "url": "https://career.hyundai-autoever.com/",
+     "note": "현대차그룹 ITSM(ServiceNow) 운영사"
+    },
+    {
+     "name": "삼성SDS",
+     "url": "https://www.samsungcareers.com/hr/",
+     "note": "삼성 커리어스에서 삼성SDS 선택"
+    }
+   ]
+  },
+  {
    "name": "해외 대기업",
    "sites": [
     {
