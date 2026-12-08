@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T22:32+09:00",
+ "updatedAt": "2026-12-08T22:36+09:00",
  "sources": [
   {
    "company": "Toyota (Woven by Toyota)",
@@ -114,30 +114,6 @@
    "ok": true
   },
   {
-   "company": "ServiceNow",
-   "ats": "smartrecruiters",
-   "board": "ServiceNow|kr",
-   "total": 0,
-   "kept": 0,
-   "ok": true
-  },
-  {
-   "company": "ServiceNow",
-   "ats": "smartrecruiters",
-   "board": "ServiceNow|jp",
-   "total": 0,
-   "kept": 0,
-   "ok": true
-  },
-  {
-   "company": "ServiceNow",
-   "ats": "smartrecruiters",
-   "board": "ServiceNow|sg",
-   "total": 0,
-   "kept": 0,
-   "ok": true
-  },
-  {
    "company": "Bosch",
    "ats": "smartrecruiters",
    "board": "BoschGroup|kr",
@@ -157,37 +133,33 @@
    "company": "NVIDIA",
    "ats": "workday",
    "board": "nvidia|wd5|NVIDIAExternalCareerSite|Seoul",
-   "total": 0,
-   "kept": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "total": 15,
+   "kept": 5,
+   "ok": true
   },
   {
    "company": "Intel",
    "ats": "workday",
    "board": "intel|wd1|External|Seoul",
-   "total": 0,
-   "kept": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "total": 8,
+   "kept": 2,
+   "ok": true
   },
   {
    "company": "Broadcom",
    "ats": "workday",
    "board": "broadcom|wd1|External_Career|Seoul",
-   "total": 0,
+   "total": 6,
    "kept": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "HPE",
    "ats": "workday",
    "board": "hpe|wd5|Jobsathpe|Seoul",
-   "total": 0,
+   "total": 23,
    "kept": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "Citi",
@@ -211,9 +183,10 @@
    "company": "Accenture",
    "ats": "workday",
    "board": "accenture|wd103|AccentureCareers|Seoul",
-   "total": 4,
+   "total": 0,
    "kept": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Kyndryl",
@@ -221,8 +194,7 @@
    "board": "kyndryl|wd5|KyndrylProfessionalCareers|Seoul",
    "total": 0,
    "kept": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "PwC",
@@ -230,7 +202,8 @@
    "board": "pwc|wd3|Global_Experienced_Careers|Seoul",
    "total": 0,
    "kept": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Adobe",
@@ -238,8 +211,7 @@
    "board": "adobe|wd5|external_experienced|Seoul",
    "total": 0,
    "kept": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "Dell",
@@ -248,25 +220,23 @@
    "total": 0,
    "kept": 0,
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 422"
   },
   {
    "company": "Red Hat",
    "ats": "workday",
    "board": "redhat|wd5|jobs|Seoul",
-   "total": 0,
-   "kept": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "total": 4,
+   "kept": 1,
+   "ok": true
   },
   {
    "company": "Mastercard",
    "ats": "workday",
    "board": "mastercard|wd1|CorporateCareers|Seoul",
-   "total": 0,
+   "total": 2,
    "kept": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "NAVER",
@@ -280,9 +250,10 @@
    "company": "카카오",
    "ats": "kakao",
    "board": "tech",
-   "total": 37,
-   "kept": 18,
-   "ok": true
+   "total": 0,
+   "kept": 0,
+   "ok": false,
+   "error": "URLError: <urlopen error timed out>"
   },
   {
    "company": "카카오뱅크",
