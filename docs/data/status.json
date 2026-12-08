@@ -1,140 +1,12 @@
 {
- "updatedAt": "2026-12-08T16:50+09:00",
+ "updatedAt": "2026-12-08T22:32+09:00",
  "sources": [
   {
-   "company": "Mercari",
-   "ats": "greenhouse",
-   "board": "mercari",
-   "total": 0,
-   "kept": 0,
-   "ok": true
-  },
-  {
-   "company": "Mercari",
-   "ats": "workable",
-   "board": "mercari",
-   "total": 140,
-   "kept": 20,
-   "ok": true
-  },
-  {
-   "company": "SmartNews",
-   "ats": "workable",
-   "board": "smartnews",
-   "total": 25,
-   "kept": 0,
-   "ok": true
-  },
-  {
-   "company": "Woven by Toyota",
+   "company": "Toyota (Woven by Toyota)",
    "ats": "lever",
    "board": "woven-by-toyota",
    "total": 154,
    "kept": 13,
-   "ok": true
-  },
-  {
-   "company": "PayPay",
-   "ats": "greenhouse",
-   "board": "paypay",
-   "total": 91,
-   "kept": 0,
-   "ok": true
-  },
-  {
-   "company": "Moloco",
-   "ats": "greenhouse",
-   "board": "moloco",
-   "total": 49,
-   "kept": 3,
-   "ok": true
-  },
-  {
-   "company": "Stripe",
-   "ats": "greenhouse",
-   "board": "stripe",
-   "total": 741,
-   "kept": 10,
-   "ok": true
-  },
-  {
-   "company": "Cloudflare",
-   "ats": "greenhouse",
-   "board": "cloudflare",
-   "total": 540,
-   "kept": 0,
-   "ok": true
-  },
-  {
-   "company": "Datadog",
-   "ats": "greenhouse",
-   "board": "datadog",
-   "total": 390,
-   "kept": 0,
-   "ok": true
-  },
-  {
-   "company": "Databricks",
-   "ats": "greenhouse",
-   "board": "databricks",
-   "total": 837,
-   "kept": 20,
-   "ok": true
-  },
-  {
-   "company": "MongoDB",
-   "ats": "greenhouse",
-   "board": "mongodb",
-   "total": 435,
-   "kept": 7,
-   "ok": true
-  },
-  {
-   "company": "Twilio",
-   "ats": "greenhouse",
-   "board": "twilio",
-   "total": 105,
-   "kept": 0,
-   "ok": true
-  },
-  {
-   "company": "GitLab",
-   "ats": "greenhouse",
-   "board": "gitlab",
-   "total": 229,
-   "kept": 4,
-   "ok": true
-  },
-  {
-   "company": "Coinbase",
-   "ats": "greenhouse",
-   "board": "coinbase",
-   "total": 253,
-   "kept": 1,
-   "ok": true
-  },
-  {
-   "company": "Okta",
-   "ats": "greenhouse",
-   "board": "okta",
-   "total": 348,
-   "kept": 0,
-   "ok": true
-  },
-  {
-   "company": "Airwallex",
-   "ats": "ashby",
-   "board": "airwallex",
-   "total": 513,
-   "kept": 37,
-   "ok": true
-  },
-  {
-   "company": "Wise",
-   "ats": "greenhouse",
-   "board": "wise",
-   "total": 19,
-   "kept": 0,
    "ok": true
   },
   {
@@ -157,16 +29,8 @@
    "company": "쿠팡",
    "ats": "greenhouse",
    "board": "coupang",
-   "total": 665,
+   "total": 667,
    "kept": 31,
-   "ok": true
-  },
-  {
-   "company": "Agoda",
-   "ats": "greenhouse",
-   "board": "agoda",
-   "total": 309,
-   "kept": 19,
    "ok": true
   },
   {
@@ -181,7 +45,7 @@
    "company": "당근",
    "ats": "greenhouse",
    "board": "daangn",
-   "total": 41,
+   "total": 42,
    "kept": 15,
    "ok": true
   },
@@ -191,54 +55,6 @@
    "board": "musinsa",
    "total": 1,
    "kept": 0,
-   "ok": true
-  },
-  {
-   "company": "Binance",
-   "ats": "greenhouse",
-   "board": "binance",
-   "total": 227,
-   "kept": 16,
-   "ok": true
-  },
-  {
-   "company": "Bybit",
-   "ats": "greenhouse",
-   "board": "bybit",
-   "total": 155,
-   "kept": 24,
-   "ok": true
-  },
-  {
-   "company": "OKX",
-   "ats": "greenhouse",
-   "board": "okx",
-   "total": 408,
-   "kept": 53,
-   "ok": true
-  },
-  {
-   "company": "Crypto.com",
-   "ats": "lever",
-   "board": "crypto",
-   "total": 102,
-   "kept": 3,
-   "ok": true
-  },
-  {
-   "company": "Circle",
-   "ats": "ashby",
-   "board": "circle",
-   "total": 2,
-   "kept": 0,
-   "ok": true
-  },
-  {
-   "company": "Canonical",
-   "ats": "greenhouse",
-   "board": "canonical",
-   "total": 319,
-   "kept": 42,
    "ok": true
   },
   {
@@ -253,24 +69,8 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "board": "anthropic",
-   "total": 679,
+   "total": 680,
    "kept": 0,
-   "ok": true
-  },
-  {
-   "company": "Snowflake",
-   "ats": "ashby",
-   "board": "snowflake",
-   "total": 400,
-   "kept": 3,
-   "ok": true
-  },
-  {
-   "company": "Elastic",
-   "ats": "greenhouse",
-   "board": "elastic",
-   "total": 371,
-   "kept": 3,
    "ok": true
   },
   {
@@ -285,7 +85,7 @@
    "company": "LINE Plus",
    "ats": "line",
    "board": "all",
-   "total": 73,
+   "total": 72,
    "kept": 3,
    "ok": true
   },
@@ -298,9 +98,41 @@
    "ok": true
   },
   {
+   "company": "Amazon / AWS",
+   "ats": "amazon",
+   "board": "JPN",
+   "total": 500,
+   "kept": 15,
+   "ok": true
+  },
+  {
+   "company": "Amazon / AWS",
+   "ats": "amazon",
+   "board": "SGP",
+   "total": 122,
+   "kept": 12,
+   "ok": true
+  },
+  {
    "company": "ServiceNow",
    "ats": "smartrecruiters",
    "board": "ServiceNow|kr",
+   "total": 0,
+   "kept": 0,
+   "ok": true
+  },
+  {
+   "company": "ServiceNow",
+   "ats": "smartrecruiters",
+   "board": "ServiceNow|jp",
+   "total": 0,
+   "kept": 0,
+   "ok": true
+  },
+  {
+   "company": "ServiceNow",
+   "ats": "smartrecruiters",
+   "board": "ServiceNow|sg",
    "total": 0,
    "kept": 0,
    "ok": true
@@ -358,27 +190,9 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Thermo Fisher",
-   "ats": "workday",
-   "board": "thermofisher|wd5|ThermoFisherCareers|Seoul",
-   "total": 0,
-   "kept": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Citi",
    "ats": "workday",
    "board": "citi|wd5|2|Seoul",
-   "total": 0,
-   "kept": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Aptiv",
-   "ats": "workday",
-   "board": "aptiv|wd5|APTIV_CAREERS|Seoul",
    "total": 0,
    "kept": 0,
    "ok": false,
@@ -394,10 +208,71 @@
    "error": "HTTP 429"
   },
   {
+   "company": "Accenture",
+   "ats": "workday",
+   "board": "accenture|wd103|AccentureCareers|Seoul",
+   "total": 4,
+   "kept": 0,
+   "ok": true
+  },
+  {
+   "company": "Kyndryl",
+   "ats": "workday",
+   "board": "kyndryl|wd5|KyndrylProfessionalCareers|Seoul",
+   "total": 0,
+   "kept": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "PwC",
+   "ats": "workday",
+   "board": "pwc|wd3|Global_Experienced_Careers|Seoul",
+   "total": 0,
+   "kept": 0,
+   "ok": true
+  },
+  {
+   "company": "Adobe",
+   "ats": "workday",
+   "board": "adobe|wd5|external_experienced|Seoul",
+   "total": 0,
+   "kept": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Dell",
+   "ats": "workday",
+   "board": "dell|wd1|External|Seoul",
+   "total": 0,
+   "kept": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Red Hat",
+   "ats": "workday",
+   "board": "redhat|wd5|jobs|Seoul",
+   "total": 0,
+   "kept": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Mastercard",
+   "ats": "workday",
+   "board": "mastercard|wd1|CorporateCareers|Seoul",
+   "total": 0,
+   "kept": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "NAVER",
    "ats": "naver",
    "board": "all",
-   "total": 31,
+   "total": 30,
    "kept": 4,
    "ok": true
   },
@@ -430,7 +305,7 @@
    "company": "SK",
    "ats": "sk",
    "board": "all",
-   "total": 139,
+   "total": 141,
    "kept": 24,
    "ok": true
   },
@@ -454,7 +329,7 @@
    "company": "CJ",
    "ats": "cj",
    "board": "all",
-   "total": 117,
+   "total": 120,
    "kept": 18,
    "ok": true
   },
