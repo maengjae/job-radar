@@ -35,6 +35,11 @@
      "note": "서울 공고"
     },
     {
+     "name": "ServiceNow",
+     "url": "https://careers.servicenow.com/jobs/",
+     "note": "채용 시스템이 바뀌어(Avature) 자동 조회 불가"
+    },
+    {
      "name": "Oracle",
      "url": "https://careers.oracle.com/en/sites/jobsearch/jobs?location=Korea",
      "note": "한국 공고"
