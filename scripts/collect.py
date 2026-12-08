@@ -8,6 +8,7 @@ import datetime as dt
 import json
 import re
 import sys
+import time
 import urllib.error
 import urllib.request
 from pathlib import Path
@@ -157,13 +158,27 @@ def post_json(url, body):
         return json.loads(r.read().decode("utf-8"))
 
 
+def workday_post(url, body):
+    """Workday는 요청이 몰리면 429를 돌려준다. 잠깐 쉬었다가 몇 번 다시 시도한다."""
+    for wait in (5, 15, 30, None):
+        try:
+            d = post_json(url, body)
+            time.sleep(1)  # 다음 요청까지 간격을 둔다
+            return d
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or wait is None:
+                raise
+            ra = e.headers.get("Retry-After", "")
+            time.sleep(int(ra) if ra.isdigit() and int(ra) <= 60 else wait)
+
+
 def from_workday(board):
     """board = "tenant|wdN|site|검색어" (예: nvidia|wd5|NVIDIAExternalCareerSite|Seoul)"""
     tenant, wd, site, query = (board.split("|") + ["Seoul"])[:4]
     base = f"https://{tenant}.{wd}.myworkdayjobs.com"
     offset, total = 0, None
     while total is None or offset < min(total, 400):
-        d = post_json(f"{base}/wday/cxs/{tenant}/{site}/jobs", {"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": query})
+        d = workday_post(f"{base}/wday/cxs/{tenant}/{site}/jobs", {"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": query})
         if total is None:
             total = d.get("total", 0)
         posts = d.get("jobPostings", [])

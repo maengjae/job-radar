@@ -80,24 +80,6 @@
       "foreign": true
     },
     {
-      "company": "ServiceNow",
-      "ats": "smartrecruiters",
-      "board": "ServiceNow|kr",
-      "foreign": true
-    },
-    {
-      "company": "ServiceNow",
-      "ats": "smartrecruiters",
-      "board": "ServiceNow|jp",
-      "foreign": true
-    },
-    {
-      "company": "ServiceNow",
-      "ats": "smartrecruiters",
-      "board": "ServiceNow|sg",
-      "foreign": true
-    },
-    {
       "company": "Bosch",
       "ats": "smartrecruiters",
       "board": "BoschGroup|kr",
