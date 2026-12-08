@@ -1,6 +1,239 @@
 {
-  "_comment": "수집할 회사 목록. ats: greenhouse | lever | ashby | workable | smartrecruiters(회사|국가) | workday(tenant|wdN|site|검색어) | amazon(국가코드) | toss | line | naver | kakao | kakaobank | lg | sk | hanwha | hyundai | cj | kb | remoteok | remotive | himalayas. foreign: true는 외국계. board는 각 채용 시스템의 회사 ID입니다(공고 모음 사이트는 분류). 회사 기준(국내·해외 공통): 대기업·계열사·상장사, 또는 매출 규모가 큰 비상장사(당근·토스·Stripe·OpenAI 등)만 넣습니다. 중소기업·스타트업과 회사 규모를 거를 수 없는 원격 공고 모음 사이트는 넣지 않습니다.",
+  "_comment": "수집할 회사 목록. ats: greenhouse | lever | ashby | workable | smartrecruiters(회사|국가) | workday(tenant|wdN|site|검색어) | amazon(국가코드) | toss | line | naver | kakao | kakaobank | lg | sk | hanwha | hyundai | cj | kb | remoteok | remotive | himalayas. foreign: true는 외국계. board는 각 채용 시스템의 회사 ID입니다(공고 모음 사이트는 분류). 회사 기준(국내·해외 공통): 대기업·계열사·상장사, 또는 매출 규모가 큰 비상장사(당근·토스·Stripe·OpenAI 등)만 넣습니다. 중소기업·스타트업과 회사 규모를 거를 수 없는 원격 공고 모음 사이트는 넣지 않습니다. 해외 회사는 이름만 들어도 아는 글로벌 대기업, 또는 ServiceNow·ITSM·클라우드 경력과 맞닿은 회사(ServiceNow 파트너 컨설팅·IT 서비스 기업)만 넣습니다. 잘 모르는 해외 회사는 _excluded로 옮겨 두었으니, 다시 받고 싶으면 sources로 옮기세요.",
   "sources": [
+    {
+      "company": "Toyota (Woven by Toyota)",
+      "ats": "lever",
+      "board": "woven-by-toyota",
+      "foreign": true
+    },
+    {
+      "company": "Canva",
+      "ats": "smartrecruiters",
+      "board": "Canva",
+      "foreign": true
+    },
+    {
+      "company": "Visa",
+      "ats": "smartrecruiters",
+      "board": "Visa",
+      "foreign": true
+    },
+    {
+      "company": "쿠팡",
+      "ats": "greenhouse",
+      "board": "coupang"
+    },
+    {
+      "company": "크래프톤",
+      "ats": "greenhouse",
+      "board": "krafton"
+    },
+    {
+      "company": "당근",
+      "ats": "greenhouse",
+      "board": "daangn"
+    },
+    {
+      "company": "무신사",
+      "ats": "ashby",
+      "board": "musinsa"
+    },
+    {
+      "company": "OpenAI",
+      "ats": "ashby",
+      "board": "openai",
+      "foreign": true
+    },
+    {
+      "company": "Anthropic",
+      "ats": "greenhouse",
+      "board": "anthropic",
+      "foreign": true
+    },
+    {
+      "company": "토스",
+      "ats": "toss",
+      "board": "all"
+    },
+    {
+      "company": "LINE Plus",
+      "ats": "line",
+      "board": "all"
+    },
+    {
+      "company": "Amazon / AWS",
+      "ats": "amazon",
+      "board": "KOR",
+      "foreign": true
+    },
+    {
+      "company": "Amazon / AWS",
+      "ats": "amazon",
+      "board": "JPN",
+      "foreign": true
+    },
+    {
+      "company": "Amazon / AWS",
+      "ats": "amazon",
+      "board": "SGP",
+      "foreign": true
+    },
+    {
+      "company": "ServiceNow",
+      "ats": "smartrecruiters",
+      "board": "ServiceNow|kr",
+      "foreign": true
+    },
+    {
+      "company": "ServiceNow",
+      "ats": "smartrecruiters",
+      "board": "ServiceNow|jp",
+      "foreign": true
+    },
+    {
+      "company": "ServiceNow",
+      "ats": "smartrecruiters",
+      "board": "ServiceNow|sg",
+      "foreign": true
+    },
+    {
+      "company": "Bosch",
+      "ats": "smartrecruiters",
+      "board": "BoschGroup|kr",
+      "foreign": true
+    },
+    {
+      "company": "Salesforce",
+      "ats": "workday",
+      "board": "salesforce|wd12|External_Career_Site|Seoul",
+      "foreign": true
+    },
+    {
+      "company": "NVIDIA",
+      "ats": "workday",
+      "board": "nvidia|wd5|NVIDIAExternalCareerSite|Seoul",
+      "foreign": true
+    },
+    {
+      "company": "Intel",
+      "ats": "workday",
+      "board": "intel|wd1|External|Seoul",
+      "foreign": true
+    },
+    {
+      "company": "Broadcom",
+      "ats": "workday",
+      "board": "broadcom|wd1|External_Career|Seoul",
+      "foreign": true
+    },
+    {
+      "company": "HPE",
+      "ats": "workday",
+      "board": "hpe|wd5|Jobsathpe|Seoul",
+      "foreign": true
+    },
+    {
+      "company": "Citi",
+      "ats": "workday",
+      "board": "citi|wd5|2|Seoul",
+      "foreign": true
+    },
+    {
+      "company": "Workday",
+      "ats": "workday",
+      "board": "workday|wd5|Workday|Seoul",
+      "foreign": true
+    },
+    {
+      "company": "Accenture",
+      "ats": "workday",
+      "board": "accenture|wd103|AccentureCareers|Seoul",
+      "foreign": true
+    },
+    {
+      "company": "Kyndryl",
+      "ats": "workday",
+      "board": "kyndryl|wd5|KyndrylProfessionalCareers|Seoul",
+      "foreign": true
+    },
+    {
+      "company": "PwC",
+      "ats": "workday",
+      "board": "pwc|wd3|Global_Experienced_Careers|Seoul",
+      "foreign": true
+    },
+    {
+      "company": "Adobe",
+      "ats": "workday",
+      "board": "adobe|wd5|external_experienced|Seoul",
+      "foreign": true
+    },
+    {
+      "company": "Dell",
+      "ats": "workday",
+      "board": "dell|wd1|External|Seoul",
+      "foreign": true
+    },
+    {
+      "company": "Red Hat",
+      "ats": "workday",
+      "board": "redhat|wd5|jobs|Seoul",
+      "foreign": true
+    },
+    {
+      "company": "Mastercard",
+      "ats": "workday",
+      "board": "mastercard|wd1|CorporateCareers|Seoul",
+      "foreign": true
+    },
+    {
+      "company": "NAVER",
+      "ats": "naver",
+      "board": "all"
+    },
+    {
+      "company": "카카오",
+      "ats": "kakao",
+      "board": "tech"
+    },
+    {
+      "company": "카카오뱅크",
+      "ats": "kakaobank",
+      "board": "all"
+    },
+    {
+      "company": "LG",
+      "ats": "lg",
+      "board": "all"
+    },
+    {
+      "company": "SK",
+      "ats": "sk",
+      "board": "all"
+    },
+    {
+      "company": "한화",
+      "ats": "hanwha",
+      "board": "all"
+    },
+    {
+      "company": "현대자동차",
+      "ats": "hyundai",
+      "board": "all"
+    },
+    {
+      "company": "CJ",
+      "ats": "cj",
+      "board": "all"
+    },
+    {
+      "company": "KB금융",
+      "ats": "kb",
+      "board": "all"
+    }
+  ],
+  "_excluded": [
     {
       "company": "Mercari",
       "ats": "greenhouse",
@@ -17,12 +250,6 @@
       "company": "SmartNews",
       "ats": "workable",
       "board": "smartnews",
-      "foreign": true
-    },
-    {
-      "company": "Woven by Toyota",
-      "ats": "lever",
-      "board": "woven-by-toyota",
       "foreign": true
     },
     {
@@ -104,42 +331,10 @@
       "foreign": true
     },
     {
-      "company": "Canva",
-      "ats": "smartrecruiters",
-      "board": "Canva",
-      "foreign": true
-    },
-    {
-      "company": "Visa",
-      "ats": "smartrecruiters",
-      "board": "Visa",
-      "foreign": true
-    },
-    {
-      "company": "쿠팡",
-      "ats": "greenhouse",
-      "board": "coupang"
-    },
-    {
       "company": "Agoda",
       "ats": "greenhouse",
       "board": "agoda",
       "foreign": true
-    },
-    {
-      "company": "크래프톤",
-      "ats": "greenhouse",
-      "board": "krafton"
-    },
-    {
-      "company": "당근",
-      "ats": "greenhouse",
-      "board": "daangn"
-    },
-    {
-      "company": "무신사",
-      "ats": "ashby",
-      "board": "musinsa"
     },
     {
       "company": "Binance",
@@ -178,18 +373,6 @@
       "foreign": true
     },
     {
-      "company": "OpenAI",
-      "ats": "ashby",
-      "board": "openai",
-      "foreign": true
-    },
-    {
-      "company": "Anthropic",
-      "ats": "greenhouse",
-      "board": "anthropic",
-      "foreign": true
-    },
-    {
       "company": "Snowflake",
       "ats": "ashby",
       "board": "snowflake",
@@ -202,73 +385,9 @@
       "foreign": true
     },
     {
-      "company": "토스",
-      "ats": "toss",
-      "board": "all"
-    },
-    {
-      "company": "LINE Plus",
-      "ats": "line",
-      "board": "all"
-    },
-    {
-      "company": "Amazon / AWS",
-      "ats": "amazon",
-      "board": "KOR",
-      "foreign": true
-    },
-    {
-      "company": "ServiceNow",
-      "ats": "smartrecruiters",
-      "board": "ServiceNow|kr",
-      "foreign": true
-    },
-    {
-      "company": "Bosch",
-      "ats": "smartrecruiters",
-      "board": "BoschGroup|kr",
-      "foreign": true
-    },
-    {
-      "company": "Salesforce",
-      "ats": "workday",
-      "board": "salesforce|wd12|External_Career_Site|Seoul",
-      "foreign": true
-    },
-    {
-      "company": "NVIDIA",
-      "ats": "workday",
-      "board": "nvidia|wd5|NVIDIAExternalCareerSite|Seoul",
-      "foreign": true
-    },
-    {
-      "company": "Intel",
-      "ats": "workday",
-      "board": "intel|wd1|External|Seoul",
-      "foreign": true
-    },
-    {
-      "company": "Broadcom",
-      "ats": "workday",
-      "board": "broadcom|wd1|External_Career|Seoul",
-      "foreign": true
-    },
-    {
-      "company": "HPE",
-      "ats": "workday",
-      "board": "hpe|wd5|Jobsathpe|Seoul",
-      "foreign": true
-    },
-    {
       "company": "Thermo Fisher",
       "ats": "workday",
       "board": "thermofisher|wd5|ThermoFisherCareers|Seoul",
-      "foreign": true
-    },
-    {
-      "company": "Citi",
-      "ats": "workday",
-      "board": "citi|wd5|2|Seoul",
       "foreign": true
     },
     {
@@ -276,57 +395,6 @@
       "ats": "workday",
       "board": "aptiv|wd5|APTIV_CAREERS|Seoul",
       "foreign": true
-    },
-    {
-      "company": "Workday",
-      "ats": "workday",
-      "board": "workday|wd5|Workday|Seoul",
-      "foreign": true
-    },
-    {
-      "company": "NAVER",
-      "ats": "naver",
-      "board": "all"
-    },
-    {
-      "company": "카카오",
-      "ats": "kakao",
-      "board": "tech"
-    },
-    {
-      "company": "카카오뱅크",
-      "ats": "kakaobank",
-      "board": "all"
-    },
-    {
-      "company": "LG",
-      "ats": "lg",
-      "board": "all"
-    },
-    {
-      "company": "SK",
-      "ats": "sk",
-      "board": "all"
-    },
-    {
-      "company": "한화",
-      "ats": "hanwha",
-      "board": "all"
-    },
-    {
-      "company": "현대자동차",
-      "ats": "hyundai",
-      "board": "all"
-    },
-    {
-      "company": "CJ",
-      "ats": "cj",
-      "board": "all"
-    },
-    {
-      "company": "KB금융",
-      "ats": "kb",
-      "board": "all"
     }
   ]
 }
