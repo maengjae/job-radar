@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T22:36+09:00",
+ "updatedAt": "2026-12-09T16:01+09:00",
  "sources": [
   {
    "company": "Toyota (Woven by Toyota)",
@@ -13,7 +13,7 @@
    "company": "Canva",
    "ats": "smartrecruiters",
    "board": "Canva",
-   "total": 37,
+   "total": 38,
    "kept": 0,
    "ok": true
   },
@@ -29,7 +29,7 @@
    "company": "쿠팡",
    "ats": "greenhouse",
    "board": "coupang",
-   "total": 667,
+   "total": 669,
    "kept": 31,
    "ok": true
   },
@@ -45,7 +45,7 @@
    "company": "당근",
    "ats": "greenhouse",
    "board": "daangn",
-   "total": 42,
+   "total": 41,
    "kept": 15,
    "ok": true
   },
@@ -61,15 +61,15 @@
    "company": "OpenAI",
    "ats": "ashby",
    "board": "openai",
-   "total": 885,
-   "kept": 15,
+   "total": 881,
+   "kept": 14,
    "ok": true
   },
   {
    "company": "Anthropic",
    "ats": "greenhouse",
    "board": "anthropic",
-   "total": 680,
+   "total": 681,
    "kept": 0,
    "ok": true
   },
@@ -77,7 +77,7 @@
    "company": "토스",
    "ats": "toss",
    "board": "all",
-   "total": 477,
+   "total": 474,
    "kept": 68,
    "ok": true
   },
@@ -85,7 +85,7 @@
    "company": "LINE Plus",
    "ats": "line",
    "board": "all",
-   "total": 72,
+   "total": 74,
    "kept": 3,
    "ok": true
   },
@@ -93,8 +93,8 @@
    "company": "Amazon / AWS",
    "ats": "amazon",
    "board": "KOR",
-   "total": 69,
-   "kept": 5,
+   "total": 71,
+   "kept": 6,
    "ok": true
   },
   {
@@ -109,7 +109,7 @@
    "company": "Amazon / AWS",
    "ats": "amazon",
    "board": "SGP",
-   "total": 122,
+   "total": 123,
    "kept": 12,
    "ok": true
   },
@@ -157,9 +157,10 @@
    "company": "HPE",
    "ats": "workday",
    "board": "hpe|wd5|Jobsathpe|Seoul",
-   "total": 23,
+   "total": 0,
    "kept": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Citi",
@@ -176,8 +177,7 @@
    "board": "workday|wd5|Workday|Seoul",
    "total": 0,
    "kept": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "Accenture",
@@ -194,7 +194,8 @@
    "board": "kyndryl|wd5|KyndrylProfessionalCareers|Seoul",
    "total": 0,
    "kept": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "PwC",
@@ -250,10 +251,9 @@
    "company": "카카오",
    "ats": "kakao",
    "board": "tech",
-   "total": 0,
-   "kept": 0,
-   "ok": false,
-   "error": "URLError: <urlopen error timed out>"
+   "total": 37,
+   "kept": 18,
+   "ok": true
   },
   {
    "company": "카카오뱅크",
@@ -268,7 +268,7 @@
    "company": "LG",
    "ats": "lg",
    "board": "all",
-   "total": 68,
+   "total": 73,
    "kept": 12,
    "ok": true
   },
@@ -276,7 +276,7 @@
    "company": "SK",
    "ats": "sk",
    "board": "all",
-   "total": 141,
+   "total": 146,
    "kept": 24,
    "ok": true
   },
@@ -284,7 +284,7 @@
    "company": "한화",
    "ats": "hanwha",
    "board": "all",
-   "total": 46,
+   "total": 45,
    "kept": 0,
    "ok": true
   },
@@ -292,7 +292,7 @@
    "company": "현대자동차",
    "ats": "hyundai",
    "board": "all",
-   "total": 77,
+   "total": 76,
    "kept": 16,
    "ok": true
   },
@@ -300,7 +300,7 @@
    "company": "CJ",
    "ats": "cj",
    "board": "all",
-   "total": 120,
+   "total": 121,
    "kept": 18,
    "ok": true
   },
