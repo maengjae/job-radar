@@ -1,6 +1,21 @@
 {
- "updatedAt": "2026-12-12T20:56+09:00",
+ "updatedAt": "2026-12-13T18:45+09:00",
  "jobs": [
+  {
+   "id": "workday:redhat|wd5|jobs|Seoul:R-059996",
+   "company": "Red Hat",
+   "title": "Specialist Solution Architect, OpenShift & App Services, South Korea",
+   "category": "클라우드/인프라",
+   "senior": true,
+   "location": "Seoul",
+   "region": "한국",
+   "url": "https://redhat.wd5.myworkdayjobs.com/en-US/jobs/job/Seoul/Specialist-Solution-Architect--OpenShift---App-Services--South-Korea_R-059996",
+   "posted": null,
+   "firstSeen": "2026-12-13",
+   "source": "workday",
+   "foreign": true,
+   "deadline": null
+  },
   {
    "id": "amazon:SGP:10500402",
    "company": "Amazon / AWS",

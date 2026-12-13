@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T20:56+09:00",
+ "updatedAt": "2026-12-13T18:45+09:00",
  "sources": [
   {
    "company": "Toyota (Woven by Toyota)",
@@ -29,7 +29,7 @@
    "company": "쿠팡",
    "ats": "greenhouse",
    "board": "coupang",
-   "total": 670,
+   "total": 671,
    "kept": 31,
    "ok": true
   },
@@ -61,7 +61,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "board": "openai",
-   "total": 905,
+   "total": 904,
    "kept": 14,
    "ok": true
   },
@@ -109,7 +109,7 @@
    "company": "Amazon / AWS",
    "ats": "amazon",
    "board": "SGP",
-   "total": 118,
+   "total": 119,
    "kept": 13,
    "ok": true
   },
@@ -165,10 +165,9 @@
    "company": "Citi",
    "ats": "workday",
    "board": "citi|wd5|2|Seoul",
-   "total": 0,
+   "total": 85,
    "kept": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "Workday",
@@ -193,8 +192,7 @@
    "board": "kyndryl|wd5|KyndrylProfessionalCareers|Seoul",
    "total": 0,
    "kept": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "PwC",
@@ -210,8 +208,7 @@
    "board": "adobe|wd5|external_experienced|Seoul",
    "total": 0,
    "kept": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "Dell",
@@ -220,25 +217,23 @@
    "total": 0,
    "kept": 0,
    "ok": false,
-   "error": "HTTP 429"
+   "error": "HTTP 422"
   },
   {
    "company": "Red Hat",
    "ats": "workday",
    "board": "redhat|wd5|jobs|Seoul",
-   "total": 0,
-   "kept": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "total": 4,
+   "kept": 1,
+   "ok": true
   },
   {
    "company": "Mastercard",
    "ats": "workday",
    "board": "mastercard|wd1|CorporateCareers|Seoul",
-   "total": 0,
+   "total": 2,
    "kept": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "NAVER",
@@ -302,7 +297,7 @@
    "company": "CJ",
    "ats": "cj",
    "board": "all",
-   "total": 127,
+   "total": 126,
    "kept": 17,
    "ok": true
   },
