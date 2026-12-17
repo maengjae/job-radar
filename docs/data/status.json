@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-16T18:56+09:00",
+ "updatedAt": "2026-12-17T11:43+09:00",
  "sources": [
   {
    "company": "Toyota (Woven by Toyota)",
    "ats": "lever",
    "board": "woven-by-toyota",
-   "total": 157,
+   "total": 162,
    "kept": 12,
    "ok": true
   },
@@ -13,7 +13,7 @@
    "company": "Canva",
    "ats": "smartrecruiters",
    "board": "Canva",
-   "total": 42,
+   "total": 41,
    "kept": 0,
    "ok": true
   },
@@ -29,7 +29,7 @@
    "company": "쿠팡",
    "ats": "greenhouse",
    "board": "coupang",
-   "total": 668,
+   "total": 667,
    "kept": 29,
    "ok": true
   },
@@ -61,7 +61,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "board": "openai",
-   "total": 900,
+   "total": 899,
    "kept": 14,
    "ok": true
   },
@@ -69,7 +69,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "board": "anthropic",
-   "total": 716,
+   "total": 720,
    "kept": 0,
    "ok": true
   },
@@ -77,15 +77,15 @@
    "company": "토스",
    "ats": "toss",
    "board": "all",
-   "total": 455,
-   "kept": 70,
+   "total": 456,
+   "kept": 71,
    "ok": true
   },
   {
    "company": "LINE Plus",
    "ats": "line",
    "board": "all",
-   "total": 72,
+   "total": 71,
    "kept": 2,
    "ok": true
   },
@@ -93,7 +93,7 @@
    "company": "Amazon / AWS",
    "ats": "amazon",
    "board": "KOR",
-   "total": 83,
+   "total": 82,
    "kept": 11,
    "ok": true
   },
@@ -125,7 +125,7 @@
    "company": "Salesforce",
    "ats": "workday",
    "board": "salesforce|wd12|External_Career_Site|Seoul",
-   "total": 16,
+   "total": 15,
    "kept": 0,
    "ok": true
   },
@@ -133,44 +133,43 @@
    "company": "NVIDIA",
    "ats": "workday",
    "board": "nvidia|wd5|NVIDIAExternalCareerSite|Seoul",
-   "total": 0,
-   "kept": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "total": 14,
+   "kept": 5,
+   "ok": true
   },
   {
    "company": "Intel",
    "ats": "workday",
    "board": "intel|wd1|External|Seoul",
-   "total": 0,
-   "kept": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "total": 6,
+   "kept": 2,
+   "ok": true
   },
   {
    "company": "Broadcom",
    "ats": "workday",
    "board": "broadcom|wd1|External_Career|Seoul",
+   "total": 6,
+   "kept": 1,
+   "ok": true
+  },
+  {
+   "company": "HPE",
+   "ats": "workday",
+   "board": "hpe|wd5|Jobsathpe|Seoul",
    "total": 0,
    "kept": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "HPE",
-   "ats": "workday",
-   "board": "hpe|wd5|Jobsathpe|Seoul",
-   "total": 24,
-   "kept": 0,
-   "ok": true
-  },
-  {
    "company": "Citi",
    "ats": "workday",
    "board": "citi|wd5|2|Seoul",
-   "total": 85,
+   "total": 0,
    "kept": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Workday",
@@ -203,7 +202,8 @@
    "board": "pwc|wd3|Global_Experienced_Careers|Seoul",
    "total": 0,
    "kept": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Adobe",
@@ -211,8 +211,7 @@
    "board": "adobe|wd5|external_experienced|Seoul",
    "total": 0,
    "kept": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "Dell",
@@ -251,9 +250,10 @@
    "company": "카카오",
    "ats": "kakao",
    "board": "tech",
-   "total": 37,
-   "kept": 18,
-   "ok": true
+   "total": 0,
+   "kept": 0,
+   "ok": false,
+   "error": "URLError: <urlopen error timed out>"
   },
   {
    "company": "카카오뱅크",
@@ -277,7 +277,7 @@
    "company": "SK",
    "ats": "sk",
    "board": "all",
-   "total": 154,
+   "total": 156,
    "kept": 25,
    "ok": true
   },
@@ -285,15 +285,16 @@
    "company": "한화",
    "ats": "hanwha",
    "board": "all",
-   "total": 42,
-   "kept": 3,
-   "ok": true
+   "total": 0,
+   "kept": 0,
+   "ok": false,
+   "error": "URLError: <urlopen error timed out>"
   },
   {
    "company": "현대자동차",
    "ats": "hyundai",
    "board": "all",
-   "total": 62,
+   "total": 64,
    "kept": 10,
    "ok": true
   },
@@ -301,7 +302,7 @@
    "company": "CJ",
    "ats": "cj",
    "board": "all",
-   "total": 111,
+   "total": 108,
    "kept": 18,
    "ok": true
   },
