@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-18T10:39+09:00",
+ "updatedAt": "2026-12-19T10:32+09:00",
  "sources": [
   {
    "company": "Toyota (Woven by Toyota)",
    "ats": "lever",
    "board": "woven-by-toyota",
-   "total": 160,
+   "total": 168,
    "kept": 12,
    "ok": true
   },
@@ -13,7 +13,7 @@
    "company": "Canva",
    "ats": "smartrecruiters",
    "board": "Canva",
-   "total": 41,
+   "total": 39,
    "kept": 0,
    "ok": true
   },
@@ -29,15 +29,15 @@
    "company": "쿠팡",
    "ats": "greenhouse",
    "board": "coupang",
-   "total": 662,
-   "kept": 30,
+   "total": 660,
+   "kept": 33,
    "ok": true
   },
   {
    "company": "크래프톤",
    "ats": "greenhouse",
    "board": "krafton",
-   "total": 66,
+   "total": 65,
    "kept": 8,
    "ok": true
   },
@@ -45,8 +45,8 @@
    "company": "당근",
    "ats": "greenhouse",
    "board": "daangn",
-   "total": 44,
-   "kept": 17,
+   "total": 43,
+   "kept": 16,
    "ok": true
   },
   {
@@ -61,15 +61,15 @@
    "company": "OpenAI",
    "ats": "ashby",
    "board": "openai",
-   "total": 889,
-   "kept": 14,
+   "total": 909,
+   "kept": 16,
    "ok": true
   },
   {
    "company": "Anthropic",
    "ats": "greenhouse",
    "board": "anthropic",
-   "total": 722,
+   "total": 728,
    "kept": 0,
    "ok": true
   },
@@ -77,15 +77,15 @@
    "company": "토스",
    "ats": "toss",
    "board": "all",
-   "total": 454,
-   "kept": 71,
+   "total": 453,
+   "kept": 70,
    "ok": true
   },
   {
    "company": "LINE Plus",
    "ats": "line",
    "board": "all",
-   "total": 71,
+   "total": 70,
    "kept": 2,
    "ok": true
   },
@@ -93,7 +93,7 @@
    "company": "Amazon / AWS",
    "ats": "amazon",
    "board": "KOR",
-   "total": 81,
+   "total": 79,
    "kept": 10,
    "ok": true
   },
@@ -109,8 +109,8 @@
    "company": "Amazon / AWS",
    "ats": "amazon",
    "board": "SGP",
-   "total": 117,
-   "kept": 11,
+   "total": 114,
+   "kept": 10,
    "ok": true
   },
   {
@@ -133,15 +133,16 @@
    "company": "NVIDIA",
    "ats": "workday",
    "board": "nvidia|wd5|NVIDIAExternalCareerSite|Seoul",
-   "total": 14,
-   "kept": 5,
-   "ok": true
+   "total": 0,
+   "kept": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Intel",
    "ats": "workday",
    "board": "intel|wd1|External|Seoul",
-   "total": 6,
+   "total": 5,
    "kept": 2,
    "ok": true
   },
@@ -176,8 +177,7 @@
    "board": "workday|wd5|Workday|Seoul",
    "total": 0,
    "kept": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "Accenture",
@@ -210,8 +210,7 @@
    "board": "adobe|wd5|external_experienced|Seoul",
    "total": 0,
    "kept": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "Dell",
@@ -226,9 +225,10 @@
    "company": "Red Hat",
    "ats": "workday",
    "board": "redhat|wd5|jobs|Seoul",
-   "total": 5,
-   "kept": 1,
-   "ok": true
+   "total": 0,
+   "kept": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Mastercard",
@@ -250,8 +250,8 @@
    "company": "카카오",
    "ats": "kakao",
    "board": "tech",
-   "total": 35,
-   "kept": 16,
+   "total": 38,
+   "kept": 17,
    "ok": true
   },
   {
@@ -276,15 +276,15 @@
    "company": "SK",
    "ats": "sk",
    "board": "all",
-   "total": 158,
-   "kept": 24,
+   "total": 169,
+   "kept": 25,
    "ok": true
   },
   {
    "company": "한화",
    "ats": "hanwha",
    "board": "all",
-   "total": 44,
+   "total": 43,
    "kept": 3,
    "ok": true
   },
@@ -292,16 +292,16 @@
    "company": "현대자동차",
    "ats": "hyundai",
    "board": "all",
-   "total": 59,
-   "kept": 10,
+   "total": 57,
+   "kept": 9,
    "ok": true
   },
   {
    "company": "CJ",
    "ats": "cj",
    "board": "all",
-   "total": 113,
-   "kept": 18,
+   "total": 117,
+   "kept": 19,
    "ok": true
   },
   {
