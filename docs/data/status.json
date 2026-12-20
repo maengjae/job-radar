@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T10:20+09:00",
+ "updatedAt": "2026-12-20T22:38+09:00",
  "sources": [
   {
    "company": "Toyota (Woven by Toyota)",
@@ -61,7 +61,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "board": "openai",
-   "total": 906,
+   "total": 904,
    "kept": 16,
    "ok": true
   },
@@ -69,7 +69,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "board": "anthropic",
-   "total": 727,
+   "total": 725,
    "kept": 0,
    "ok": true
   },
@@ -77,7 +77,7 @@
    "company": "토스",
    "ats": "toss",
    "board": "all",
-   "total": 453,
+   "total": 452,
    "kept": 70,
    "ok": true
   },
@@ -133,10 +133,9 @@
    "company": "NVIDIA",
    "ats": "workday",
    "board": "nvidia|wd5|NVIDIAExternalCareerSite|Seoul",
-   "total": 0,
-   "kept": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "total": 13,
+   "kept": 4,
+   "ok": true
   },
   {
    "company": "Intel",
@@ -151,18 +150,18 @@
    "company": "Broadcom",
    "ats": "workday",
    "board": "broadcom|wd1|External_Career|Seoul",
-   "total": 6,
-   "kept": 1,
-   "ok": true
+   "total": 0,
+   "kept": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "HPE",
    "ats": "workday",
    "board": "hpe|wd5|Jobsathpe|Seoul",
-   "total": 0,
+   "total": 26,
    "kept": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "Citi",
@@ -179,16 +178,16 @@
    "board": "workday|wd5|Workday|Seoul",
    "total": 0,
    "kept": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Accenture",
    "ats": "workday",
    "board": "accenture|wd103|AccentureCareers|Seoul",
-   "total": 0,
+   "total": 6,
    "kept": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "Kyndryl",
@@ -196,8 +195,7 @@
    "board": "kyndryl|wd5|KyndrylProfessionalCareers|Seoul",
    "total": 0,
    "kept": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "PwC",
@@ -230,9 +228,10 @@
    "company": "Red Hat",
    "ats": "workday",
    "board": "redhat|wd5|jobs|Seoul",
-   "total": 5,
-   "kept": 1,
-   "ok": true
+   "total": 0,
+   "kept": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Mastercard",
@@ -255,9 +254,10 @@
    "company": "카카오",
    "ats": "kakao",
    "board": "tech",
-   "total": 38,
-   "kept": 17,
-   "ok": true
+   "total": 0,
+   "kept": 0,
+   "ok": false,
+   "error": "URLError: <urlopen error timed out>"
   },
   {
    "company": "카카오뱅크",
@@ -306,7 +306,7 @@
    "ats": "cj",
    "board": "all",
    "total": 117,
-   "kept": 19,
+   "kept": 18,
    "ok": true
   },
   {
@@ -317,6 +317,70 @@
    "kept": 0,
    "ok": false,
    "error": "URLError: <urlopen error timed out>"
+  },
+  {
+   "company": "삼성",
+   "ats": "samsung",
+   "board": "all",
+   "total": 4,
+   "kept": 0,
+   "ok": true
+  },
+  {
+   "company": "두산",
+   "ats": "doosan",
+   "board": "all",
+   "total": 25,
+   "kept": 3,
+   "ok": true
+  },
+  {
+   "company": "HD현대",
+   "ats": "recruiter",
+   "board": "recruit.hd.com",
+   "total": 22,
+   "kept": 0,
+   "ok": true
+  },
+  {
+   "company": "KT",
+   "ats": "recruiter",
+   "board": "recruit.kt.com",
+   "total": 24,
+   "kept": 2,
+   "ok": true
+  },
+  {
+   "company": "현대오토에버",
+   "ats": "greetinghr",
+   "board": "career.hyundai-autoever.com/ko/apply",
+   "total": 55,
+   "kept": 20,
+   "ok": true
+  },
+  {
+   "company": "ServiceNow",
+   "ats": "smartrecruiters",
+   "board": "ServiceNow|kr",
+   "total": 0,
+   "kept": 0,
+   "ok": true
+  },
+  {
+   "company": "ServiceNow",
+   "ats": "smartrecruiters",
+   "board": "ServiceNow|jp",
+   "total": 0,
+   "kept": 0,
+   "ok": true
+  },
+  {
+   "company": "ServiceNow",
+   "ats": "smartrecruiters",
+   "board": "ServiceNow|sg",
+   "total": 0,
+   "kept": 0,
+   "ok": true
   }
  ]
 }
