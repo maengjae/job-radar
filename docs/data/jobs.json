@@ -1,6 +1,21 @@
 {
- "updatedAt": "2026-12-19T10:32+09:00",
+ "updatedAt": "2026-12-20T10:20+09:00",
  "jobs": [
+  {
+   "id": "workday:redhat|wd5|jobs|Seoul:R-059996",
+   "company": "Red Hat",
+   "title": "Specialist Solution Architect, OpenShift & App Services, South Korea",
+   "category": "클라우드/인프라",
+   "senior": true,
+   "location": "Seoul",
+   "region": "한국",
+   "url": "https://redhat.wd5.myworkdayjobs.com/en-US/jobs/job/Seoul/Specialist-Solution-Architect--OpenShift---App-Services--South-Korea_R-059996",
+   "posted": null,
+   "firstSeen": "2026-12-20",
+   "source": "workday",
+   "foreign": true,
+   "deadline": null
+  },
   {
    "id": "greenhouse:coupang:8497699",
    "company": "쿠팡",
@@ -464,36 +479,6 @@
    "firstSeen": "2026-12-17",
    "source": "toss",
    "foreign": false,
-   "deadline": null
-  },
-  {
-   "id": "workday:intel|wd1|External|Seoul:JR0286865",
-   "company": "Intel",
-   "title": "Software Enabling and Optimization Engineer",
-   "category": "소프트웨어",
-   "senior": false,
-   "location": "South Korea, Seoul",
-   "region": "한국",
-   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/South-Korea-Seoul/Software-Enabling-and-Optimization-Engineer_JR0286865",
-   "posted": null,
-   "firstSeen": "2026-12-17",
-   "source": "workday",
-   "foreign": true,
-   "deadline": null
-  },
-  {
-   "id": "workday:intel|wd1|External|Seoul:JR0288353",
-   "company": "Intel",
-   "title": "Software Enabling and Optimization Engineer",
-   "category": "소프트웨어",
-   "senior": false,
-   "location": "South Korea, Seoul",
-   "region": "한국",
-   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/South-Korea-Seoul/Software-Enabling-and-Optimization-Engineer_JR0288353",
-   "posted": null,
-   "firstSeen": "2026-12-17",
-   "source": "workday",
-   "foreign": true,
    "deadline": null
   },
   {

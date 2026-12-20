@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T10:32+09:00",
+ "updatedAt": "2026-12-20T10:20+09:00",
  "sources": [
   {
    "company": "Toyota (Woven by Toyota)",
@@ -61,7 +61,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "board": "openai",
-   "total": 909,
+   "total": 906,
    "kept": 16,
    "ok": true
   },
@@ -69,7 +69,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "board": "anthropic",
-   "total": 728,
+   "total": 727,
    "kept": 0,
    "ok": true
   },
@@ -142,9 +142,10 @@
    "company": "Intel",
    "ats": "workday",
    "board": "intel|wd1|External|Seoul",
-   "total": 5,
-   "kept": 2,
-   "ok": true
+   "total": 0,
+   "kept": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Broadcom",
@@ -158,9 +159,10 @@
    "company": "HPE",
    "ats": "workday",
    "board": "hpe|wd5|Jobsathpe|Seoul",
-   "total": 26,
+   "total": 0,
    "kept": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Citi",
@@ -183,9 +185,10 @@
    "company": "Accenture",
    "ats": "workday",
    "board": "accenture|wd103|AccentureCareers|Seoul",
-   "total": 6,
+   "total": 0,
    "kept": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Kyndryl",
@@ -193,7 +196,8 @@
    "board": "kyndryl|wd5|KyndrylProfessionalCareers|Seoul",
    "total": 0,
    "kept": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "PwC",
@@ -210,7 +214,8 @@
    "board": "adobe|wd5|external_experienced|Seoul",
    "total": 0,
    "kept": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Dell",
@@ -225,18 +230,18 @@
    "company": "Red Hat",
    "ats": "workday",
    "board": "redhat|wd5|jobs|Seoul",
-   "total": 0,
-   "kept": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "total": 5,
+   "kept": 1,
+   "ok": true
   },
   {
    "company": "Mastercard",
    "ats": "workday",
    "board": "mastercard|wd1|CorporateCareers|Seoul",
-   "total": 2,
+   "total": 0,
    "kept": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "NAVER",
@@ -270,7 +275,7 @@
    "total": 0,
    "kept": 0,
    "ok": false,
-   "error": "HTTP 401"
+   "error": "HTTP 503"
   },
   {
    "company": "SK",
