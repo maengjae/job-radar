@@ -1,5 +1,5 @@
 {
-  "_comment": "수집할 회사 목록. ats: greenhouse | lever | ashby | workable | smartrecruiters(회사|국가) | workday(tenant|wdN|site|검색어) | amazon(국가코드) | toss | line | naver | kakao | kakaobank | lg | sk | hanwha | hyundai | cj | kb | remoteok | remotive | himalayas. foreign: true는 외국계. board는 각 채용 시스템의 회사 ID입니다(공고 모음 사이트는 분류). 회사 기준(국내·해외 공통): 대기업·계열사·상장사, 또는 매출 규모가 큰 비상장사(당근·토스·Stripe·OpenAI 등)만 넣습니다. 중소기업·스타트업과 회사 규모를 거를 수 없는 원격 공고 모음 사이트는 넣지 않습니다. 해외 회사는 이름만 들어도 아는 글로벌 대기업, 또는 ServiceNow·ITSM·클라우드 경력과 맞닿은 회사(ServiceNow 파트너 컨설팅·IT 서비스 기업)만 넣습니다. 잘 모르는 해외 회사는 _excluded로 옮겨 두었으니, 다시 받고 싶으면 sources로 옮기세요.",
+  "_comment": "수집할 회사 목록. ats: greenhouse | lever | ashby | workable | smartrecruiters(회사|국가) | workday(tenant|wdN|site|검색어) | amazon(국가코드) | toss | line | naver | kakao | kakaobank | lg | sk | hanwha | hyundai | cj | kb | doosan | samsung | recruiter(사이트 주소: recruit.hd.com, recruit.kt.com) | greetinghr(사이트주소/공고목록경로) | remoteok | remotive | himalayas. foreign: true는 외국계. board는 각 채용 시스템의 회사 ID입니다(공고 모음 사이트는 분류). 회사 기준(국내·해외 공통): 대기업·계열사·상장사, 또는 매출 규모가 큰 비상장사(당근·토스·Stripe·OpenAI 등)만 넣습니다. 중소기업·스타트업과 회사 규모를 거를 수 없는 원격 공고 모음 사이트는 넣지 않습니다. 해외 회사는 이름만 들어도 아는 글로벌 대기업, 또는 ServiceNow·ITSM·클라우드 경력과 맞닿은 회사(ServiceNow 파트너 컨설팅·IT 서비스 기업)만 넣습니다. 잘 모르는 해외 회사는 _excluded로 옮겨 두었으니, 다시 받고 싶으면 sources로 옮기세요.",
   "sources": [
     {
       "company": "Toyota (Woven by Toyota)",
@@ -213,6 +213,49 @@
       "company": "KB금융",
       "ats": "kb",
       "board": "all"
+    },
+    {
+      "company": "삼성",
+      "ats": "samsung",
+      "board": "all"
+    },
+    {
+      "company": "두산",
+      "ats": "doosan",
+      "board": "all"
+    },
+    {
+      "company": "HD현대",
+      "ats": "recruiter",
+      "board": "recruit.hd.com"
+    },
+    {
+      "company": "KT",
+      "ats": "recruiter",
+      "board": "recruit.kt.com"
+    },
+    {
+      "company": "현대오토에버",
+      "ats": "greetinghr",
+      "board": "career.hyundai-autoever.com/ko/apply"
+    },
+    {
+      "company": "ServiceNow",
+      "ats": "smartrecruiters",
+      "board": "ServiceNow|kr",
+      "foreign": true
+    },
+    {
+      "company": "ServiceNow",
+      "ats": "smartrecruiters",
+      "board": "ServiceNow|jp",
+      "foreign": true
+    },
+    {
+      "company": "ServiceNow",
+      "ats": "smartrecruiters",
+      "board": "ServiceNow|sg",
+      "foreign": true
     }
   ],
   "_excluded": [

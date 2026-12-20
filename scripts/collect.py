@@ -1,10 +1,11 @@
 """채용 공고 수집기.
 
 sources.json에 적힌 회사들의 공개 채용 API(Greenhouse, Lever, Ashby, Workable,
-SmartRecruiters, Workday, Amazon·토스·LINE 공식 API)에서 공고를 받아 직무·지역으로 거른 뒤 docs/data/에 저장한다.
+SmartRecruiters, Workday, Amazon·토스·LINE 공식 API, 국내 대기업 채용 사이트)에서 공고를 받아 직무·지역으로 거른 뒤 docs/data/에 저장한다.
 표준 라이브러리만 사용한다.
 """
 import datetime as dt
+import html
 import json
 import re
 import sys
@@ -26,7 +27,7 @@ ROLE_RULES = [
     ("AI/데이터", r"(?<![a-z])ai(?![a-z]).{0,20}(engineer|developer|개발|엔지니어)|ai ?(엔지니어|개발자)|mlops|ml ops|\bllm\b|data engineer|데이터 ?엔지니어|데이터 ?플랫폼"),
     ("소프트웨어", r"software\b.{0,40}\b(engineer|developer)|software development|product engineer|full[- ]?stack|소프트웨어|개발자|풀스택|(it|sw|s/w|시스템|서비스|프로덕트|웹|응용|애플리케이션|어플리케이션|솔루션|금융 ?it|디지털)\s*(설계/)?개발|운영/개발|개발/운영"),
 ]
-EXCLUDE = r"security|secops|appsec|cyber|penetration|pentest|vulnerab|threat|\bsoc\b|ciso|identity and access|보안|정보보호|침해|취약점|관제|모의해킹|intern(ship)?\b|산업기능요원|전문연구요원|인턴|contract|contractor|계약직|temporary|\btemp\b|fixed[- ]term|part[- ]time|freelance|\d+[- ]?month|파견|new grad|graduate|sales|account exec|recruit|marketing|designer|android|\bios\b|front[- ]?end|data scientist|machine learning research|manager,|counsel|legal|assistant|project manager|program manager|product manager"
+EXCLUDE = r"security|secops|appsec|cyber|penetration|pentest|vulnerab|threat|\bsoc\b|ciso|identity and access|보안|정보보호|침해|취약점|관제|모의해킹|intern(ship)?\b|산업기능요원|전문연구요원|인턴|contract|contractor|계약직|temporary|\btemp\b|fixed[- ]term|part[- ]time|freelance|\d+[- ]?month|파견|new grad|graduate|sales|account exec|recruit|marketing|(?<!운)영업|마케팅|designer|android|\bios\b|front[- ]?end|data scientist|machine learning research|manager,|counsel|legal|assistant|project manager|program manager|product manager"
 SENIOR = r"senior|\bsr\.?\b|staff|principal|lead|head of|director|manager|architect|distinguished|시니어|리드|수석"
 
 # 지역 판별: 아시아·원격만 남긴다
@@ -434,6 +435,137 @@ def from_naver(board):
         first += len(items)
 
 
+# ── 국내 대기업 자체 채용 사이트 2 (robots.txt 허용 확인, 2026-12) ──
+
+def pick_title(notice, parts):
+    """그룹 공채처럼 제목이 '경력사원 채용'뿐이면 직무에 맞는 모집 분야를 제목 뒤에 붙인다."""
+    if classify(notice):
+        return notice
+    for part in parts:
+        if part and classify(part):
+            return f"{notice} · {part}"
+    return notice
+
+
+def get_text(url, data=None):
+    req = urllib.request.Request(url, data=data, headers={"User-Agent": UA, "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8"} if data else {"User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return r.read().decode("utf-8", "replace")
+
+
+def strip_tags(s):
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s))).strip()
+
+
+def from_recruiter(board):
+    """마이다스 채용 솔루션을 쓰는 그룹 채용 사이트(HD현대 recruit.hd.com, KT recruit.kt.com). board = 사이트 주소."""
+    if board == "recruit.hd.com":
+        d = fetch_json("https://recruit.hd.com/api/v1/jobda/getRecruitNoticeList?isPost=true&LANG=KR")
+    else:
+        d = fetch_json(f"https://{board}/api/recruit?currentPage=1&pageSize=200&isInProgress=true&isContainsContents=false")
+    today = dt.date.today().isoformat()
+    for j in d.get("data") or []:
+        end = (j.get("receiveEndDatetime") or "")[:10]
+        if j.get("isPost") is False or j.get("isInProgress") is False or (end and end < today):
+            continue
+        sectors = j.get("recruitSectorList") or []
+        parts = [x.get("jobDetail") or x.get("job") or re.sub(r"-[^-]*$", "", x.get("recruitSectorName", "")) for x in sectors]
+        name = j.get("recruitNoticeName", "")
+        company = j.get("company") or (sectors[0].get("companyName") if sectors else None) or j.get("companyCategory") or ""
+        m = re.match(r"^\[([^\]]+)\]\s*", name)
+        if m:
+            company = company or m.group(1)
+            name = name[m.end():]
+        yield {
+            "jid": str(j["recruitNoticeSn"]),
+            "title": pick_title(name, list(dict.fromkeys(parts))),
+            "company": company or None,
+            "location": " / ".join(dict.fromkeys(x.get("area", "") for x in sectors if x.get("area"))) + " Korea",
+            "url": j.get("recruitNoticeUrl") or f"https://{board}/",
+            "posted": iso(j.get("receiveStartDatetime")),
+            "deadline": end or None,
+            "etype": j.get("recruitTypeName", ""),
+        }
+
+
+def from_doosan(board):
+    """두산그룹 커리어두산(career.doosan.com). 목록 HTML 한 장에 진행 중 공고가 모두 나온다."""
+    page = get_text("https://career.doosan.com/dsp/sa/RecList.jsp")
+    for m in re.finditer(r"goDetail\('(\d+)'[^>]*class=\"list-tit\">(.*?)</a>", page, re.S):
+        block = m.group(2)
+        company = strip_tags(re.sub(r"<span.*", "", re.search(r'class="company">(.*?)</div>', block, re.S).group(1), flags=re.S)).replace("(주)", "")
+        kind = strip_tags((re.search(r'class="badge-type">(.*?)</span>', block, re.S) or [None, ""])[1])
+        title = strip_tags((re.search(r"<strong>(.*?)</strong>", block, re.S) or [None, ""])[1])
+        period = re.findall(r"\d{4}-\d{2}-\d{2}", block)
+        yield {
+            "jid": m.group(1),
+            "title": title,
+            "company": company or "두산",
+            "location": "Korea",
+            "url": "https://career.doosan.com/dsp/sa/RecList.jsp",  # 상세는 POST 화면이라 목록으로 연결
+            "posted": period[0] if period else None,
+            "deadline": period[-1] if len(period) > 1 else None,
+            "etype": kind,
+            # (주)두산 디지털이노베이션(DI)은 그룹 IT 조직이라 '분야별 경력채용'도 IT운영으로 본다
+            "category": "IT운영/플랫폼" if "디지털이노베이션" in company else None,
+        }
+
+
+def from_samsung(board):
+    """삼성 커리어스(samsungcareers.com) 채용공고 목록. 모집 분야 태그로 직무를 판단한다."""
+    import urllib.parse
+    page, pages = 1, 1
+    while page <= min(pages, 10):
+        form = {"currentPageNo": page, "intNo": 0, "strVal": "", "strTxt": "", "strKey": "", "strCompany": "", "strType": "", "strOrderBy": "", "strEntity": ""}
+        text = get_text("https://www.samsungcareers.com/hr/list.data", urllib.parse.urlencode(form).encode())
+        mx = re.search(r'class="divCnt"[^>]*data-max="(\d+)"', text)
+        pages = int(mx.group(1)) if mx else 1
+        for li in re.split(r"<li>", text)[1:]:
+            no = re.search(r'<a href="/#none"\s+data-value="([\d,]+)"', li)
+            if not no:
+                continue
+            no = no.group(1).replace(",", "")
+            title = strip_tags((re.search(r'class="title">(.*?)</h3>', li, re.S) or [None, ""])[1])
+            tags = [strip_tags(t) for t in re.findall(r'class="flag grey">(.*?)</span>', li, re.S)]
+            period = re.findall(r"\d{4}\.\d{2}\.\d{2}", li)
+            yield {
+                "jid": no,
+                "title": pick_title(title, tags),
+                "company": strip_tags((re.search(r'class="company">(.*?)</p>', li, re.S) or [None, ""])[1]) or "삼성",
+                "location": "Korea",
+                "url": f"https://www.samsungcareers.com/hr/?no={no}",
+                "posted": period[0].replace(".", "-") if period else None,
+                "deadline": period[-1].replace(".", "-") if len(period) > 1 else None,
+            }
+        page += 1
+
+
+def from_greetinghr(board):
+    """그리팅(GreetingHR) 채용 사이트. board = "사이트주소/공고목록경로" (예: career.hyundai-autoever.com/ko/apply).
+    페이지에 함께 내려오는 __NEXT_DATA__의 공고 목록을 읽는다."""
+    host = board.split("/")[0]
+    page = get_text(f"https://{board}")
+    nd = json.loads(re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', page, re.S).group(1))
+    props = nd["props"]["pageProps"]
+    queries = props["dehydratedState"]["queries"]
+    company = (props.get("careerBaseInfo") or {}).get("workspace", {}).get("name") or host
+    openings = next(q["state"]["data"] for q in queries if q["queryKey"][0] == "openings")
+    for o in openings:
+        pos = (o.get("openingJobPosition") or {}).get("openingJobPositions") or [{}]
+        place = pos[0].get("workspacePlace") or {}
+        emp = (pos[0].get("jobPositionEmployment") or {}).get("employmentType", "")
+        yield {
+            "jid": str(o["openingId"]),
+            "title": o.get("title", ""),
+            "company": (o.get("group") or {}).get("name") or company,
+            "location": (place.get("location") or place.get("place") or "") + " Korea",
+            "url": f"https://{host}/ko/o/{o['openingId']}",
+            "posted": iso(o.get("openDate")),
+            "deadline": iso(o.get("dueDate")),
+            "etype": "regular" if emp == "FULL_TIME_WORKER" else emp,
+        }
+
+
 # ── 공고 모음 사이트 (공개 API, 출처 표기 조건 준수: 각 공고 링크가 원 사이트로 연결됨) ──
 
 def remote_loc(restr):
@@ -515,6 +647,10 @@ FETCHERS = {
     "kakao": from_kakao,
     "kakaobank": from_kakaobank,
     "naver": from_naver,
+    "recruiter": from_recruiter,
+    "doosan": from_doosan,
+    "samsung": from_samsung,
+    "greetinghr": from_greetinghr,
 }
 AGGREGATORS = {"remoteok": "Remote OK", "remotive": "Remotive", "himalayas": "Himalayas"}
 
@@ -522,10 +658,12 @@ AGGREGATORS = {"remoteok": "Remote OK", "remotive": "Remotive", "himalayas": "Hi
 FOREIGN = re.compile(r"[぀-ヿ㐀-䶿一-鿿ｦ-ﾟ]")  # 일본어 가나·한자(중국어 포함)
 
 
-def classify(title):
+def classify(title, hint=None):
     t = title.lower()
     if re.search(EXCLUDE, t):
         return None
+    if hint:
+        return hint
     if FOREIGN.search(t):
         # 영어·한국어가 아닌 글자가 섞인 제목은 영어 부분만으로 직무를 판단한다.
         # 일본어로만 된 공고(예: バックエンドエンジニア)는 여기서 빠진다.
@@ -542,6 +680,8 @@ def classify(title):
 def is_permanent(etype):
     """채용 시스템이 알려준 고용 형태가 계약직·인턴·파트타임이면 제외. 정보가 없으면 제목 필터에 맡긴다."""
     e = str(etype or "").lower().replace("-", "").replace("_", "").replace(" ", "")
+    if "\uc815\uaddc\uc9c1" in e:  # 정규직 (예: "정규직,계약직"처럼 함께 적힌 경우)
+        return True
     bad = ("contract", "temp", "fixed", "intern", "parttime", "freelance", "seasonal",
            "\u5951\u7d04", "\u6d3e\u9063", "\u30a4\u30f3\u30bf\u30fc\u30f3", "\u30a2\u30eb\u30d0\u30a4\u30c8",  # 契約, 派遣, インターン, アルバイト
            "\uacc4\uc57d", "\uc778\ud134", "\ud30c\uacac")  # 계약, 인턴, 파견
@@ -591,7 +731,7 @@ def main():
                     continue
                 if r.get("deadline") and re.match(r"\d{4}-\d{2}-\d{2}$", str(r["deadline"])) and r["deadline"] < today:
                     continue  # 마감 지난 공고
-                cat = classify(r["title"])
+                cat = classify(r["title"], r.get("category"))
                 reg = region_of(r["location"])
                 if not cat or not reg:
                     continue
