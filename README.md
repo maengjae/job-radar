@@ -48,4 +48,8 @@ git add docs/private/resume.json && git commit -m "이력서 갱신" && git push
 4. 저장소 Settings → Secrets and variables → Actions에 `GDRIVE_SA_KEY`(JSON 내용 전체)와 `RESUME_PASSWORD`(이력서 비밀번호)를 추가합니다.
 5. Actions 탭 → "이력서 동기화 (Google Drive)" → Run workflow로 한 번 실행해 확인합니다.
 
+### Drive 파일 제자리 교체 (선택)
+
+Run workflow에 `resume_staging_id` / `career_staging_id`(새 PDF를 올려 둔 Drive 스테이징 파일 ID)를 넣으면, 암호화 전에 `scripts/drive_replace.py`가 그 내용을 **기존 두 PDF의 같은 파일 ID에 새 버전으로** 올립니다. 새 파일을 만들지 않으므로 입사지원 사이트에 연결해 둔 파일이 그대로 최신 내용을 가리킵니다. 교체 대상은 `FILES`의 두 ID로 고정입니다. 이 기능을 쓰려면 두 PDF를 서비스 계정에 **편집자**로, 스테이징 파일(또는 그 폴더)을 **뷰어** 이상으로 공유해야 합니다. resume-tools 저장소의 `resume-update` 스킬이 이 입력을 채워 실행합니다.
+
 비밀번호를 바꿀 때는 `RESUME_PASSWORD` 시크릿을 바꾸고, Run workflow에서 "다시 암호화"를 체크해 실행합니다. Drive에서 파일을 새로 올려 ID가 바뀌면 `FILES`도 고쳐 주세요(같은 파일에 "새 버전 업로드"를 하면 ID가 그대로입니다).
