@@ -265,7 +265,7 @@
 
   function jobRow(j) {
     const soon = j.deadline && /^\d{4}-/.test(j.deadline) && j.deadline <= shift(runDay, 3);
-    const via = ['Remote OK', 'Remotive', 'Himalayas', '사람인'].includes(j.source) ? `${j.source} 경유` : '';
+    const via = ['Remote OK', 'Remotive', 'Himalayas'].includes(j.source) ? `${j.source} 경유` : '';
     const loc = (j.location || '').replace(/\s*Korea$/, '').trim();
     return el('a', {className: 'job', href: j.url, target: '_blank', rel: 'noopener noreferrer'},
       markOf(j.company),

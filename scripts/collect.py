@@ -1,13 +1,12 @@
 """채용 공고 수집기.
 
 sources.json에 적힌 회사들의 공개 채용 API(Greenhouse, Lever, Ashby, Workable,
-SmartRecruiters, Workday, Amazon·토스·LINE 공식 API, 국내 대기업 채용 사이트)와 사람인 공식 Open API의 ServiceNow 키워드 검색에서 공고를 받아 직무·지역으로 거른 뒤 docs/data/에 저장한다.
+SmartRecruiters, Workday, Amazon·토스·LINE 공식 API, 국내 대기업 채용 사이트)에서 공고를 받아 직무·지역으로 거른 뒤 docs/data/에 저장한다.
 표준 라이브러리만 사용한다.
 """
 import datetime as dt
 import html
 import json
-import os
 import re
 import sys
 import time
@@ -626,52 +625,6 @@ def from_himalayas(board):
             break
 
 
-# ── 채용 플랫폼 키워드 검색 (공식 API만 사용) ──
-
-SERVICENOW = r"servicenow|service ?now|서비스 ?나우|\bitsm\b"
-
-
-def from_saramin(board):
-    """사람인 Open API(https://oapi.saramin.co.kr) 키워드 검색. board = "검색어|검색어" (검색어마다 따로 부른다).
-
-    access-key는 SARAMIN_ACCESS_KEY 환경 변수(Actions 시크릿)로 받는다. 하루 500회 한도라 검색어당 최대 3페이지만 본다.
-    상업적 재판매 금지·출처 오인 금지 조건이 있어, 대시보드에 "사람인 경유"로 표시하고 원 공고 링크로 보낸다.
-    """
-    import urllib.parse
-    key = os.environ.get("SARAMIN_ACCESS_KEY", "").strip()
-    if not key:
-        raise RuntimeError("SARAMIN_ACCESS_KEY 시크릿이 없어 건너뜀")
-    seen = set()
-    for kw in [k.strip() for k in board.split("|") if k.strip()]:
-        for page in range(3):
-            q = urllib.parse.urlencode({"access-key": key, "keywords": kw, "count": 110, "start": page, "sort": "pd"})
-            d = fetch_json(f"https://oapi.saramin.co.kr/job-search?{q}")
-            jobs = ((d.get("jobs") or {}).get("job")) or []
-            for j in jobs:
-                if j["id"] in seen or str(j.get("active", "1")) != "1":
-                    continue
-                seen.add(j["id"])
-                pos = j.get("position") or {}
-                title = html.unescape(pos.get("title", ""))
-                tags = html.unescape(str(j.get("keyword") or ""))
-                exp = j.get("expiration-timestamp")
-                yield {
-                    "jid": str(j["id"]),
-                    "title": title,
-                    "company": html.unescape(((j.get("company") or {}).get("detail") or {}).get("name", "")),
-                    "location": html.unescape((pos.get("location") or {}).get("name", "")).replace(",", " / ") + " Korea",
-                    "url": j.get("url", ""),
-                    "posted": iso(int(j["posting-timestamp"]) * 1000) if str(j.get("posting-timestamp", "")).isdigit() else None,
-                    "deadline": dt.datetime.fromtimestamp(int(exp), KST).date().isoformat() if str(exp or "").isdigit() else None,
-                    "etype": html.unescape((pos.get("job-type") or {}).get("name", "")),
-                    # 제목이나 공고 키워드에 ServiceNow·ITSM이 있으면 제목이 직무 규칙에 안 맞아도 IT운영으로 남긴다
-                    "category": "IT운영/플랫폼" if re.search(SERVICENOW, f"{title} {tags}".lower()) else None,
-                }
-            total = int((d.get("jobs") or {}).get("total") or 0)
-            if (page + 1) * 110 >= total:
-                break
-
-
 FETCHERS = {
     "greenhouse": from_greenhouse,
     "lever": from_lever,
@@ -694,13 +647,12 @@ FETCHERS = {
     "kakao": from_kakao,
     "kakaobank": from_kakaobank,
     "naver": from_naver,
-    "saramin": from_saramin,
     "recruiter": from_recruiter,
     "doosan": from_doosan,
     "samsung": from_samsung,
     "greetinghr": from_greetinghr,
 }
-AGGREGATORS = {"remoteok": "Remote OK", "remotive": "Remotive", "himalayas": "Himalayas", "saramin": "사람인"}
+AGGREGATORS = {"remoteok": "Remote OK", "remotive": "Remotive", "himalayas": "Himalayas"}
 
 
 FOREIGN = re.compile(r"[぀-ヿ㐀-䶿一-鿿ｦ-ﾟ]")  # 일본어 가나·한자(중국어 포함)
@@ -728,7 +680,7 @@ def classify(title, hint=None):
 def is_permanent(etype):
     """채용 시스템이 알려준 고용 형태가 계약직·인턴·파트타임이면 제외. 정보가 없으면 제목 필터에 맡긴다."""
     e = str(etype or "").lower().replace("-", "").replace("_", "").replace(" ", "")
-    if "\uc815\uaddc\uc9c1" in e:  # 정규직 (예: 사람인의 "정규직,계약직")
+    if "\uc815\uaddc\uc9c1" in e:  # 정규직 (예: "정규직,계약직"처럼 함께 적힌 경우)
         return True
     bad = ("contract", "temp", "fixed", "intern", "parttime", "freelance", "seasonal",
            "\u5951\u7d04", "\u6d3e\u9063", "\u30a4\u30f3\u30bf\u30fc\u30f3", "\u30a2\u30eb\u30d0\u30a4\u30c8",  # 契約, 派遣, インターン, アルバイト
