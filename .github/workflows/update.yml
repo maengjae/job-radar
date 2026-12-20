@@ -25,6 +25,8 @@ jobs:
           python-version: "3.12"
       - name: 공고 수집
         run: python scripts/collect.py
+        env:
+          SARAMIN_ACCESS_KEY: ${{ secrets.SARAMIN_ACCESS_KEY }}   # 없으면 사람인만 건너뜀
       - name: 변경 사항 커밋
         run: |
           git config user.name "job-radar-bot"

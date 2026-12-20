@@ -1,11 +1,13 @@
 """채용 공고 수집기.
 
 sources.json에 적힌 회사들의 공개 채용 API(Greenhouse, Lever, Ashby, Workable,
-SmartRecruiters, Workday, Amazon·토스·LINE 공식 API)에서 공고를 받아 직무·지역으로 거른 뒤 docs/data/에 저장한다.
+SmartRecruiters, Workday, Amazon·토스·LINE 공식 API)와 사람인 공식 Open API의 ServiceNow 키워드 검색에서 공고를 받아 직무·지역으로 거른 뒤 docs/data/에 저장한다.
 표준 라이브러리만 사용한다.
 """
 import datetime as dt
+import html
 import json
+import os
 import re
 import sys
 import time
@@ -26,7 +28,7 @@ ROLE_RULES = [
     ("AI/데이터", r"(?<![a-z])ai(?![a-z]).{0,20}(engineer|developer|개발|엔지니어)|ai ?(엔지니어|개발자)|mlops|ml ops|\bllm\b|data engineer|데이터 ?엔지니어|데이터 ?플랫폼"),
     ("소프트웨어", r"software\b.{0,40}\b(engineer|developer)|software development|product engineer|full[- ]?stack|소프트웨어|개발자|풀스택|(it|sw|s/w|시스템|서비스|프로덕트|웹|응용|애플리케이션|어플리케이션|솔루션|금융 ?it|디지털)\s*(설계/)?개발|운영/개발|개발/운영"),
 ]
-EXCLUDE = r"security|secops|appsec|cyber|penetration|pentest|vulnerab|threat|\bsoc\b|ciso|identity and access|보안|정보보호|침해|취약점|관제|모의해킹|intern(ship)?\b|산업기능요원|전문연구요원|인턴|contract|contractor|계약직|temporary|\btemp\b|fixed[- ]term|part[- ]time|freelance|\d+[- ]?month|파견|new grad|graduate|sales|account exec|recruit|marketing|designer|android|\bios\b|front[- ]?end|data scientist|machine learning research|manager,|counsel|legal|assistant|project manager|program manager|product manager"
+EXCLUDE = r"security|secops|appsec|cyber|penetration|pentest|vulnerab|threat|\bsoc\b|ciso|identity and access|보안|정보보호|침해|취약점|관제|모의해킹|intern(ship)?\b|산업기능요원|전문연구요원|인턴|contract|contractor|계약직|temporary|\btemp\b|fixed[- ]term|part[- ]time|freelance|\d+[- ]?month|파견|new grad|graduate|sales|account exec|recruit|marketing|(?<!운)영업|마케팅|designer|android|\bios\b|front[- ]?end|data scientist|machine learning research|manager,|counsel|legal|assistant|project manager|program manager|product manager"
 SENIOR = r"senior|\bsr\.?\b|staff|principal|lead|head of|director|manager|architect|distinguished|시니어|리드|수석"
 
 # 지역 판별: 아시아·원격만 남긴다
@@ -493,6 +495,52 @@ def from_himalayas(board):
             break
 
 
+# ── 채용 플랫폼 키워드 검색 (공식 API만 사용) ──
+
+SERVICENOW = r"servicenow|service ?now|서비스 ?나우|\bitsm\b"
+
+
+def from_saramin(board):
+    """사람인 Open API(https://oapi.saramin.co.kr) 키워드 검색. board = "검색어|검색어" (검색어마다 따로 부른다).
+
+    access-key는 SARAMIN_ACCESS_KEY 환경 변수(Actions 시크릿)로 받는다. 하루 500회 한도라 검색어당 최대 3페이지만 본다.
+    상업적 재판매 금지·출처 오인 금지 조건이 있어, 대시보드에 "사람인 경유"로 표시하고 원 공고 링크로 보낸다.
+    """
+    import urllib.parse
+    key = os.environ.get("SARAMIN_ACCESS_KEY", "").strip()
+    if not key:
+        raise RuntimeError("SARAMIN_ACCESS_KEY 시크릿이 없어 건너뜀")
+    seen = set()
+    for kw in [k.strip() for k in board.split("|") if k.strip()]:
+        for page in range(3):
+            q = urllib.parse.urlencode({"access-key": key, "keywords": kw, "count": 110, "start": page, "sort": "pd"})
+            d = fetch_json(f"https://oapi.saramin.co.kr/job-search?{q}")
+            jobs = ((d.get("jobs") or {}).get("job")) or []
+            for j in jobs:
+                if j["id"] in seen or str(j.get("active", "1")) != "1":
+                    continue
+                seen.add(j["id"])
+                pos = j.get("position") or {}
+                title = html.unescape(pos.get("title", ""))
+                tags = html.unescape(str(j.get("keyword") or ""))
+                exp = j.get("expiration-timestamp")
+                yield {
+                    "jid": str(j["id"]),
+                    "title": title,
+                    "company": html.unescape(((j.get("company") or {}).get("detail") or {}).get("name", "")),
+                    "location": html.unescape((pos.get("location") or {}).get("name", "")).replace(",", " / ") + " Korea",
+                    "url": j.get("url", ""),
+                    "posted": iso(int(j["posting-timestamp"]) * 1000) if str(j.get("posting-timestamp", "")).isdigit() else None,
+                    "deadline": dt.datetime.fromtimestamp(int(exp), KST).date().isoformat() if str(exp or "").isdigit() else None,
+                    "etype": html.unescape((pos.get("job-type") or {}).get("name", "")),
+                    # 제목이나 공고 키워드에 ServiceNow·ITSM이 있으면 제목이 직무 규칙에 안 맞아도 IT운영으로 남긴다
+                    "category": "IT운영/플랫폼" if re.search(SERVICENOW, f"{title} {tags}".lower()) else None,
+                }
+            total = int((d.get("jobs") or {}).get("total") or 0)
+            if (page + 1) * 110 >= total:
+                break
+
+
 FETCHERS = {
     "greenhouse": from_greenhouse,
     "lever": from_lever,
@@ -515,17 +563,20 @@ FETCHERS = {
     "kakao": from_kakao,
     "kakaobank": from_kakaobank,
     "naver": from_naver,
+    "saramin": from_saramin,
 }
-AGGREGATORS = {"remoteok": "Remote OK", "remotive": "Remotive", "himalayas": "Himalayas"}
+AGGREGATORS = {"remoteok": "Remote OK", "remotive": "Remotive", "himalayas": "Himalayas", "saramin": "사람인"}
 
 
 FOREIGN = re.compile(r"[぀-ヿ㐀-䶿一-鿿ｦ-ﾟ]")  # 일본어 가나·한자(중국어 포함)
 
 
-def classify(title):
+def classify(title, hint=None):
     t = title.lower()
     if re.search(EXCLUDE, t):
         return None
+    if hint:
+        return hint
     if FOREIGN.search(t):
         # 영어·한국어가 아닌 글자가 섞인 제목은 영어 부분만으로 직무를 판단한다.
         # 일본어로만 된 공고(예: バックエンドエンジニア)는 여기서 빠진다.
@@ -542,6 +593,8 @@ def classify(title):
 def is_permanent(etype):
     """채용 시스템이 알려준 고용 형태가 계약직·인턴·파트타임이면 제외. 정보가 없으면 제목 필터에 맡긴다."""
     e = str(etype or "").lower().replace("-", "").replace("_", "").replace(" ", "")
+    if "\uc815\uaddc\uc9c1" in e:  # 정규직 (예: 사람인의 "정규직,계약직")
+        return True
     bad = ("contract", "temp", "fixed", "intern", "parttime", "freelance", "seasonal",
            "\u5951\u7d04", "\u6d3e\u9063", "\u30a4\u30f3\u30bf\u30fc\u30f3", "\u30a2\u30eb\u30d0\u30a4\u30c8",  # 契約, 派遣, インターン, アルバイト
            "\uacc4\uc57d", "\uc778\ud134", "\ud30c\uacac")  # 계약, 인턴, 파견
@@ -591,7 +644,7 @@ def main():
                     continue
                 if r.get("deadline") and re.match(r"\d{4}-\d{2}-\d{2}$", str(r["deadline"])) and r["deadline"] < today:
                     continue  # 마감 지난 공고
-                cat = classify(r["title"])
+                cat = classify(r["title"], r.get("category"))
                 reg = region_of(r["location"])
                 if not cat or not reg:
                     continue
