@@ -1,0 +1,35 @@
+name: 이력서 Drive 파일 교체 (같은 파일 ID)
+
+# Drive 스테이징 파일의 내용을 기존 이력서·경력기술서 PDF에 새 버전으로 올린다.
+# 새 파일을 만들지 않아 파일 ID가 그대로다. 대시보드 갱신은 sync-resume.yml이 평소처럼 6시간마다 가져간다.
+on:
+  workflow_dispatch:
+    inputs:
+      resume_staging_id:
+        description: "새 이력서 PDF가 담긴 Drive 스테이징 파일 ID"
+        type: string
+        default: ""
+      career_staging_id:
+        description: "새 경력기술서 PDF가 담긴 Drive 스테이징 파일 ID"
+        type: string
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  replace:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 패키지 설치
+        run: pip install google-auth requests cryptography
+      - name: 같은 파일 ID에 새 버전 업로드
+        env:
+          GDRIVE_SA_KEY: ${{ secrets.GDRIVE_SA_KEY }}
+          RESUME_STAGING_ID: ${{ inputs.resume_staging_id }}
+          CAREER_STAGING_ID: ${{ inputs.career_staging_id }}
+        run: python scripts/drive_replace.py

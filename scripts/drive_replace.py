@@ -3,7 +3,7 @@
 새 파일을 올리지 않고 같은 파일 ID에 새 버전을 올리므로(Drive의 "새 버전 업로드"와 같음),
 입사지원 사이트에 연결해 둔 기존 파일이 그대로 최신 내용을 가리킨다.
 
-sync-resume.yml에서 workflow_dispatch 입력이 있을 때 sync_resume.py보다 먼저 실행된다.
+.github/workflows/drive-replace.yml(수동 실행)에서 쓴다. 대시보드는 sync-resume.yml이 평소처럼 가져간다.
 
 환경 변수:
     GDRIVE_SA_KEY       서비스 계정 JSON 키. 대상 두 PDF에 '편집자'로, 스테이징 파일에 '뷰어' 이상으로
