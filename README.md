@@ -36,16 +36,16 @@ python scripts/encrypt_resume.py "새 비밀번호" 맹재영_이력서.pdf 맹�
 git add docs/private/resume.json && git commit -m "이력서 갱신" && git push
 ```
 
-### Google Drive 자동 동기화
+### Google Drive 동기화
 
-`.github/workflows/sync-resume.yml`이 6시간마다 Google Drive의 이력서·경력기술서 PDF를 확인하고, 바뀌었을 때만 `docs/private/resume.json`을 다시 암호화해 커밋합니다(`scripts/sync_resume.py`). Drive 파일 ID는 스크립트 위쪽 `FILES`에 있습니다.
+`.github/workflows/sync-resume.yml`을 실행하면 Google Drive의 이력서·경력기술서 PDF를 받아, 바뀌었을 때만 `docs/private/resume.json`을 다시 암호화해 커밋합니다(`scripts/sync_resume.py`). 예약 실행은 없고, 새 PDF를 Drive에 올린 뒤 Run workflow에 그 파일 ID(`resume_file_id` / `career_file_id`)를 넣어 실행합니다. 비운 쪽은 지난번 파일을 그대로 씁니다. 쓰고 있는 ID는 `resume.json`의 `sync.ids`에 남습니다. resume-tools 저장소의 Claude 스킬이 업로드부터 실행까지 대신합니다.
 
 처음 한 번 설정:
 
 1. Google Cloud 콘솔에서 프로젝트를 만들고 **Google Drive API**를 사용 설정합니다.
 2. **서비스 계정**을 만들고 키(JSON)를 내려받습니다.
-3. Drive에서 두 PDF를 서비스 계정 이메일(`...@...iam.gserviceaccount.com`)에 **뷰어**로 공유합니다.
+3. Drive에서 PDF를 서비스 계정 이메일(`...@...iam.gserviceaccount.com`)에 **뷰어**로 공유합니다. 새로 올리는 PDF도 매번 공유해야 합니다.
 4. 저장소 Settings → Secrets and variables → Actions에 `GDRIVE_SA_KEY`(JSON 내용 전체)와 `RESUME_PASSWORD`(이력서 비밀번호)를 추가합니다.
 5. Actions 탭 → "이력서 동기화 (Google Drive)" → Run workflow로 한 번 실행해 확인합니다.
 
-비밀번호를 바꿀 때는 `RESUME_PASSWORD` 시크릿을 바꾸고, Run workflow에서 "다시 암호화"를 체크해 실행합니다. Drive에서 파일을 새로 올려 ID가 바뀌면 `FILES`도 고쳐 주세요(같은 파일에 "새 버전 업로드"를 하면 ID가 그대로입니다).
+비밀번호를 바꿀 때는 `RESUME_PASSWORD` 시크릿을 바꾸고, Run workflow에서 "다시 암호화"를 체크해 실행합니다.

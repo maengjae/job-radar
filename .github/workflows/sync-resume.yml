@@ -1,10 +1,17 @@
 name: 이력서 동기화 (Google Drive)
 
+# 예약 실행 없음: 이력서를 Drive에 새로 올린 뒤 수동(또는 resume-tools의 Claude 스킬이 API로) 실행한다.
 on:
-  schedule:
-    - cron: "15 */6 * * *"   # 6시간마다 (KST 00:15, 06:15, 12:15, 18:15 무렵)
   workflow_dispatch:
     inputs:
+      resume_file_id:
+        description: "새 이력서 PDF의 Drive 파일 ID (비우면 지난번 파일)"
+        type: string
+        default: ""
+      career_file_id:
+        description: "새 경력기술서 PDF의 Drive 파일 ID (비우면 지난번 파일)"
+        type: string
+        default: ""
       force:
         description: "Drive 파일이 그대로여도 다시 암호화 (비밀번호 변경 시)"
         type: boolean
@@ -32,6 +39,8 @@ jobs:
           GDRIVE_SA_KEY: ${{ secrets.GDRIVE_SA_KEY }}
           RESUME_PASSWORD: ${{ secrets.RESUME_PASSWORD }}
           FORCE: ${{ inputs.force && '1' || '0' }}
+          RESUME_FILE_ID: ${{ inputs.resume_file_id }}
+          CAREER_FILE_ID: ${{ inputs.career_file_id }}
         run: python scripts/sync_resume.py
       - name: 변경 사항 커밋
         run: |
