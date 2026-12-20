@@ -238,24 +238,6 @@
       "company": "현대오토에버",
       "ats": "greetinghr",
       "board": "career.hyundai-autoever.com/ko/apply"
-    },
-    {
-      "company": "ServiceNow",
-      "ats": "smartrecruiters",
-      "board": "ServiceNow|kr",
-      "foreign": true
-    },
-    {
-      "company": "ServiceNow",
-      "ats": "smartrecruiters",
-      "board": "ServiceNow|jp",
-      "foreign": true
-    },
-    {
-      "company": "ServiceNow",
-      "ats": "smartrecruiters",
-      "board": "ServiceNow|sg",
-      "foreign": true
     }
   ],
   "_excluded": [
