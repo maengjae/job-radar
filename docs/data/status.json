@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-23T11:48+09:00",
+ "updatedAt": "2026-12-24T11:53+09:00",
  "sources": [
   {
    "company": "Toyota (Woven by Toyota)",
    "ats": "lever",
    "board": "woven-by-toyota",
-   "total": 166,
-   "kept": 12,
+   "total": 174,
+   "kept": 11,
    "ok": true
   },
   {
@@ -29,7 +29,7 @@
    "company": "쿠팡",
    "ats": "greenhouse",
    "board": "coupang",
-   "total": 659,
+   "total": 668,
    "kept": 33,
    "ok": true
   },
@@ -37,7 +37,7 @@
    "company": "크래프톤",
    "ats": "greenhouse",
    "board": "krafton",
-   "total": 60,
+   "total": 59,
    "kept": 7,
    "ok": true
   },
@@ -45,7 +45,7 @@
    "company": "당근",
    "ats": "greenhouse",
    "board": "daangn",
-   "total": 43,
+   "total": 41,
    "kept": 15,
    "ok": true
   },
@@ -61,7 +61,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "board": "openai",
-   "total": 891,
+   "total": 885,
    "kept": 16,
    "ok": true
   },
@@ -77,7 +77,7 @@
    "company": "토스",
    "ats": "toss",
    "board": "all",
-   "total": 445,
+   "total": 449,
    "kept": 69,
    "ok": true
   },
@@ -85,7 +85,7 @@
    "company": "LINE Plus",
    "ats": "line",
    "board": "all",
-   "total": 69,
+   "total": 68,
    "kept": 2,
    "ok": true
   },
@@ -93,7 +93,7 @@
    "company": "Amazon / AWS",
    "ats": "amazon",
    "board": "KOR",
-   "total": 80,
+   "total": 82,
    "kept": 13,
    "ok": true
   },
@@ -109,8 +109,8 @@
    "company": "Amazon / AWS",
    "ats": "amazon",
    "board": "SGP",
-   "total": 110,
-   "kept": 9,
+   "total": 107,
+   "kept": 8,
    "ok": true
   },
   {
@@ -125,7 +125,7 @@
    "company": "Salesforce",
    "ats": "workday",
    "board": "salesforce|wd12|External_Career_Site|Seoul",
-   "total": 14,
+   "total": 13,
    "kept": 0,
    "ok": true
   },
@@ -141,36 +141,34 @@
    "company": "Intel",
    "ats": "workday",
    "board": "intel|wd1|External|Seoul",
-   "total": 0,
-   "kept": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "total": 5,
+   "kept": 2,
+   "ok": true
   },
   {
    "company": "Broadcom",
    "ats": "workday",
    "board": "broadcom|wd1|External_Career|Seoul",
-   "total": 7,
-   "kept": 1,
-   "ok": true
+   "total": 0,
+   "kept": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "HPE",
    "ats": "workday",
    "board": "hpe|wd5|Jobsathpe|Seoul",
-   "total": 0,
+   "total": 24,
    "kept": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "Citi",
    "ats": "workday",
    "board": "citi|wd5|2|Seoul",
-   "total": 0,
+   "total": 86,
    "kept": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "Workday",
@@ -178,8 +176,7 @@
    "board": "workday|wd5|Workday|Seoul",
    "total": 0,
    "kept": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "Accenture",
@@ -235,25 +232,24 @@
    "company": "Mastercard",
    "ats": "workday",
    "board": "mastercard|wd1|CorporateCareers|Seoul",
-   "total": 0,
+   "total": 2,
    "kept": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "NAVER",
    "ats": "naver",
    "board": "all",
-   "total": 25,
-   "kept": 2,
+   "total": 29,
+   "kept": 1,
    "ok": true
   },
   {
    "company": "카카오",
    "ats": "kakao",
    "board": "tech",
-   "total": 38,
-   "kept": 17,
+   "total": 40,
+   "kept": 19,
    "ok": true
   },
   {
@@ -278,7 +274,7 @@
    "company": "SK",
    "ats": "sk",
    "board": "all",
-   "total": 182,
+   "total": 183,
    "kept": 27,
    "ok": true
   },
@@ -286,15 +282,15 @@
    "company": "한화",
    "ats": "hanwha",
    "board": "all",
-   "total": 40,
-   "kept": 3,
+   "total": 41,
+   "kept": 5,
    "ok": true
   },
   {
    "company": "현대자동차",
    "ats": "hyundai",
    "board": "all",
-   "total": 56,
+   "total": 55,
    "kept": 9,
    "ok": true
   },
@@ -302,7 +298,7 @@
    "company": "CJ",
    "ats": "cj",
    "board": "all",
-   "total": 121,
+   "total": 125,
    "kept": 17,
    "ok": true
   },
@@ -319,7 +315,7 @@
    "company": "삼성",
    "ats": "samsung",
    "board": "all",
-   "total": 3,
+   "total": 4,
    "kept": 0,
    "ok": true
   },
@@ -327,7 +323,7 @@
    "company": "두산",
    "ats": "doosan",
    "board": "all",
-   "total": 26,
+   "total": 29,
    "kept": 3,
    "ok": true
   },
@@ -335,7 +331,7 @@
    "company": "HD현대",
    "ats": "recruiter",
    "board": "recruit.hd.com",
-   "total": 21,
+   "total": 23,
    "kept": 0,
    "ok": true
   },
@@ -351,8 +347,8 @@
    "company": "현대오토에버",
    "ats": "greetinghr",
    "board": "career.hyundai-autoever.com/ko/apply",
-   "total": 56,
-   "kept": 20,
+   "total": 55,
+   "kept": 21,
    "ok": true
   }
  ]
