@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-24T11:53+09:00",
+ "updatedAt": "2026-12-25T11:43+09:00",
  "sources": [
   {
    "company": "Toyota (Woven by Toyota)",
    "ats": "lever",
    "board": "woven-by-toyota",
-   "total": 174,
+   "total": 175,
    "kept": 11,
    "ok": true
   },
@@ -13,7 +13,7 @@
    "company": "Canva",
    "ats": "smartrecruiters",
    "board": "Canva",
-   "total": 36,
+   "total": 30,
    "kept": 0,
    "ok": true
   },
@@ -29,7 +29,7 @@
    "company": "쿠팡",
    "ats": "greenhouse",
    "board": "coupang",
-   "total": 668,
+   "total": 667,
    "kept": 33,
    "ok": true
   },
@@ -45,7 +45,7 @@
    "company": "당근",
    "ats": "greenhouse",
    "board": "daangn",
-   "total": 41,
+   "total": 42,
    "kept": 15,
    "ok": true
   },
@@ -61,7 +61,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "board": "openai",
-   "total": 885,
+   "total": 878,
    "kept": 16,
    "ok": true
   },
@@ -77,8 +77,8 @@
    "company": "토스",
    "ats": "toss",
    "board": "all",
-   "total": 449,
-   "kept": 69,
+   "total": 442,
+   "kept": 66,
    "ok": true
   },
   {
@@ -93,7 +93,7 @@
    "company": "Amazon / AWS",
    "ats": "amazon",
    "board": "KOR",
-   "total": 82,
+   "total": 81,
    "kept": 13,
    "ok": true
   },
@@ -125,7 +125,7 @@
    "company": "Salesforce",
    "ats": "workday",
    "board": "salesforce|wd12|External_Career_Site|Seoul",
-   "total": 13,
+   "total": 12,
    "kept": 0,
    "ok": true
   },
@@ -158,9 +158,10 @@
    "company": "HPE",
    "ats": "workday",
    "board": "hpe|wd5|Jobsathpe|Seoul",
-   "total": 24,
+   "total": 0,
    "kept": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Citi",
@@ -200,8 +201,7 @@
    "board": "pwc|wd3|Global_Experienced_Careers|Seoul",
    "total": 0,
    "kept": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "Adobe",
@@ -224,9 +224,10 @@
    "company": "Red Hat",
    "ats": "workday",
    "board": "redhat|wd5|jobs|Seoul",
-   "total": 5,
-   "kept": 1,
-   "ok": true
+   "total": 0,
+   "kept": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Mastercard",
@@ -240,8 +241,8 @@
    "company": "NAVER",
    "ats": "naver",
    "board": "all",
-   "total": 29,
-   "kept": 1,
+   "total": 34,
+   "kept": 3,
    "ok": true
   },
   {
@@ -274,7 +275,7 @@
    "company": "SK",
    "ats": "sk",
    "board": "all",
-   "total": 183,
+   "total": 190,
    "kept": 27,
    "ok": true
   },
@@ -282,7 +283,7 @@
    "company": "한화",
    "ats": "hanwha",
    "board": "all",
-   "total": 41,
+   "total": 42,
    "kept": 5,
    "ok": true
   },
@@ -298,7 +299,7 @@
    "company": "CJ",
    "ats": "cj",
    "board": "all",
-   "total": 125,
+   "total": 127,
    "kept": 17,
    "ok": true
   },
@@ -315,7 +316,7 @@
    "company": "삼성",
    "ats": "samsung",
    "board": "all",
-   "total": 4,
+   "total": 3,
    "kept": 0,
    "ok": true
   },
@@ -347,8 +348,8 @@
    "company": "현대오토에버",
    "ats": "greetinghr",
    "board": "career.hyundai-autoever.com/ko/apply",
-   "total": 55,
-   "kept": 21,
+   "total": 56,
+   "kept": 22,
    "ok": true
   }
  ]
