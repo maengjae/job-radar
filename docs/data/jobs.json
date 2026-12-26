@@ -1,6 +1,21 @@
 {
- "updatedAt": "2026-12-25T11:43+09:00",
+ "updatedAt": "2026-12-26T11:33+09:00",
  "jobs": [
+  {
+   "id": "workday:redhat|wd5|jobs|Seoul:R-059996",
+   "company": "Red Hat",
+   "title": "Specialist Solution Architect, OpenShift & App Services, South Korea",
+   "category": "클라우드/인프라",
+   "senior": true,
+   "location": "Seoul",
+   "region": "한국",
+   "url": "https://redhat.wd5.myworkdayjobs.com/en-US/jobs/job/Seoul/Specialist-Solution-Architect--OpenShift---App-Services--South-Korea_R-059996",
+   "posted": null,
+   "firstSeen": "2026-12-26",
+   "source": "workday",
+   "foreign": true,
+   "deadline": null
+  },
   {
    "id": "greetinghr:career.hyundai-autoever.com/ko/apply:249614",
    "company": "현대오토에버",
@@ -1562,21 +1577,6 @@
    "deadline": null
   },
   {
-   "id": "lever:woven-by-toyota:19eba664-5273-4221-831c-e27a8266a4f7",
-   "company": "Toyota (Woven by Toyota)",
-   "title": "AI Engineer, Driver Workload Estimation",
-   "category": "AI/데이터",
-   "senior": false,
-   "location": "Tokyo / Susono, Shizuoka",
-   "region": "일본",
-   "url": "https://jobs.lever.co/woven-by-toyota/19eba664-5273-4221-831c-e27a8266a4f7",
-   "posted": "2026-04-27",
-   "firstSeen": "2026-12-16",
-   "source": "lever",
-   "foreign": true,
-   "deadline": null
-  },
-  {
    "id": "amazon:KOR:10629062",
    "company": "Amazon / AWS",
    "title": "Datacenter Network Cable Install Technician, Infrastructure Delivery",
@@ -2297,21 +2297,6 @@
    "deadline": null
   },
   {
-   "id": "greenhouse:coupang:8401284",
-   "company": "쿠팡",
-   "title": "Staff, Backend Engineer (Monetization) - Coupang Play",
-   "category": "백엔드",
-   "senior": true,
-   "location": "Singapore",
-   "region": "싱가포르",
-   "url": "https://job-boards.greenhouse.io/coupang/jobs/8401284",
-   "posted": "2026-11-18",
-   "firstSeen": "2026-11-19",
-   "source": "greenhouse",
-   "foreign": false,
-   "deadline": null
-  },
-  {
    "id": "greenhouse:coupang:8394940",
    "company": "쿠팡",
    "title": "Staff, Backend Engineer (Monetization) - Coupang Play",
@@ -2320,6 +2305,21 @@
    "location": "Seoul, South Korea",
    "region": "한국",
    "url": "https://job-boards.greenhouse.io/coupang/jobs/8394940",
+   "posted": "2026-11-18",
+   "firstSeen": "2026-11-19",
+   "source": "greenhouse",
+   "foreign": false,
+   "deadline": null
+  },
+  {
+   "id": "greenhouse:coupang:8401284",
+   "company": "쿠팡",
+   "title": "Staff, Backend Engineer (Monetization) - Coupang Play",
+   "category": "백엔드",
+   "senior": true,
+   "location": "Singapore",
+   "region": "싱가포르",
+   "url": "https://job-boards.greenhouse.io/coupang/jobs/8401284",
    "posted": "2026-11-18",
    "firstSeen": "2026-11-19",
    "source": "greenhouse",
@@ -3028,36 +3028,6 @@
    "posted": "2021-09-01",
    "firstSeen": "2026-11-13",
    "source": "toss",
-   "foreign": false,
-   "deadline": null
-  },
-  {
-   "id": "sk:all:R262417",
-   "company": "SK inc.(AX)",
-   "title": "AI 기반 차세대 통신 BSS/OSS(NOVA) 응용개발 분야 전문가 영입",
-   "category": "소프트웨어",
-   "senior": false,
-   "location": "Seoul Korea",
-   "region": "한국",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262417",
-   "posted": null,
-   "firstSeen": "2026-11-13",
-   "source": "sk",
-   "foreign": false,
-   "deadline": null
-  },
-  {
-   "id": "sk:all:R262418",
-   "company": "SK inc.(AX)",
-   "title": "Telco. 컨택센터 Application 운영/개발 전문가 영입",
-   "category": "소프트웨어",
-   "senior": false,
-   "location": "Gyeonggi/Incheon Korea",
-   "region": "한국",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262418",
-   "posted": null,
-   "firstSeen": "2026-11-13",
-   "source": "sk",
    "foreign": false,
    "deadline": null
   },
@@ -4349,21 +4319,6 @@
    "firstSeen": "2026-11-08",
    "source": "amazon",
    "foreign": true,
-   "deadline": null
-  },
-  {
-   "id": "sk:all:R262415",
-   "company": "SK inc.(AX)",
-   "title": "제조 AI · Data 분야 [Data Engineer / DevOps(k8s)] 전문가 영입",
-   "category": "클라우드/인프라",
-   "senior": false,
-   "location": "Gyeonggi/Incheon Korea",
-   "region": "한국",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262415",
-   "posted": null,
-   "firstSeen": "2026-11-08",
-   "source": "sk",
-   "foreign": false,
    "deadline": null
   },
   {
